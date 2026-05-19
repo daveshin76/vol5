@@ -1,0 +1,1072 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>중등 독해 연습 자료 Vol. 5 — Phillips Leaders Academy</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;700;900&family=Noto+Sans+KR:wght@300;400;500;700&family=DM+Serif+Display:ital@0;1&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0f1f3d; --gold: #c9a227; --gold-light: #f0d97a;
+    --cream: #faf7f0; --warm-white: #fffef9; --mid-gray: #5a6475;
+    --light-gray: #e8e4d9; --accent-blue: #2563a8; --accent-purple: #00897b;
+    --text-dark: #1a1a2e;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Noto Sans KR', sans-serif; background: var(--cream); color: var(--text-dark); line-height: 1.8; }
+  .cover {
+    min-height: 100vh;
+    background: linear-gradient(145deg, #0f1f3d 0%, #0a1f35 45%, #0d0d2b 100%);
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center; padding: 60px 40px; position: relative; overflow: hidden;
+  }
+  .cover::before {
+    content: ''; position: absolute; inset: 0;
+    background: radial-gradient(ellipse 60% 50% at 30% 40%, rgba(0,137,123,0.18) 0%, transparent 70%),
+      radial-gradient(ellipse 40% 60% at 75% 70%, rgba(201,162,39,0.12) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .cover-stars { position: absolute; inset: 0;
+    background-image: radial-gradient(1.5px 1.5px at 10% 15%, rgba(255,255,255,0.6) 0%, transparent 100%),
+      radial-gradient(1px 1px at 25% 60%, rgba(255,255,255,0.4) 0%, transparent 100%),
+      radial-gradient(2px 2px at 60% 20%, rgba(201,162,39,0.5) 0%, transparent 100%),
+      radial-gradient(1.5px 1.5px at 80% 35%, rgba(255,255,255,0.5) 0%, transparent 100%),
+      radial-gradient(1px 1px at 45% 80%, rgba(0,212,255,0.6) 0%, transparent 100%),
+      radial-gradient(2px 2px at 90% 10%, rgba(255,255,255,0.5) 0%, transparent 100%),
+      radial-gradient(1px 1px at 15% 90%, rgba(201,162,39,0.4) 0%, transparent 100%),
+      radial-gradient(1.5px 1.5px at 70% 75%, rgba(255,255,255,0.4) 0%, transparent 100%);
+  }
+  .cover-badge { position: relative; background: var(--gold); color: var(--navy); font-family: 'Lato', sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 3px; text-transform: uppercase; padding: 8px 28px; border-radius: 2px; margin-bottom: 40px; }
+  .cover-icon { position: relative; font-size: 64px; margin-bottom: 16px; }
+  .cover-vol { position: relative; font-family: 'DM Serif Display', serif; font-size: clamp(72px, 14vw, 140px); color: transparent; -webkit-text-stroke: 2px rgba(201,162,39,0.4); line-height: 1; margin-bottom: 8px; user-select: none; }
+  .cover-title-ko { position: relative; font-family: 'Noto Serif KR', serif; font-size: clamp(24px, 4.5vw, 46px); font-weight: 900; color: #ffffff; letter-spacing: 2px; margin-bottom: 8px; }
+  .cover-title-ko span { color: var(--gold-light); }
+  .cover-topic { position: relative; font-family: 'Noto Serif KR', serif; font-size: clamp(16px, 2.5vw, 24px); font-weight: 400; color: rgba(200,170,255,0.85); letter-spacing: 3px; margin-bottom: 12px; }
+  .cover-subtitle { font-family: 'Lato', sans-serif; font-size: 14px; color: rgba(255,255,255,0.4); letter-spacing: 4px; text-transform: uppercase; margin-bottom: 60px; }
+  .cover-divider { width: 80px; height: 2px; background: linear-gradient(90deg, transparent, var(--gold), transparent); margin: 0 auto 40px; }
+  .cover-school { position: relative; font-family: 'Lato', sans-serif; font-weight: 300; font-size: 15px; color: rgba(255,255,255,0.45); letter-spacing: 3px; text-transform: uppercase; }
+  .cover-date { position: relative; font-family: 'DM Serif Display', serif; font-style: italic; font-size: 18px; color: var(--gold); margin-top: 16px; }
+  .section-header { text-align: center; padding: 80px 40px 60px; background: linear-gradient(135deg, #0f1f3d 0%, #0a1f35 100%); color: white; position: relative; overflow: hidden; }
+  .section-header::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, transparent 0%, #00897b 20%, var(--gold) 50%, #00897b 80%, transparent 100%); }
+  .section-header h2 { font-family: 'Noto Serif KR', serif; font-size: 28px; font-weight: 700; margin-bottom: 8px; }
+  .section-header p { font-size: 14px; color: rgba(255,255,255,0.5); letter-spacing: 2px; font-family: 'Lato', sans-serif; text-transform: uppercase; }
+  .container { max-width: 900px; margin: 0 auto; padding: 60px 40px 100px; }
+  .passage-card { background: var(--warm-white); border-radius: 4px; margin-bottom: 48px; overflow: hidden; box-shadow: 0 2px 20px rgba(15,31,61,0.07), 0 1px 4px rgba(15,31,61,0.05); transition: box-shadow 0.3s ease; border-left: 4px solid var(--accent-purple); }
+  .passage-card:nth-child(3n+1) { border-left-color: var(--accent-purple); }
+  .passage-card:nth-child(3n+2) { border-left-color: var(--gold); }
+  .passage-card:nth-child(3n)   { border-left-color: var(--accent-blue); }
+  .passage-card:hover { box-shadow: 0 8px 40px rgba(15,31,61,0.13), 0 2px 8px rgba(15,31,61,0.08); }
+  .card-header { background: linear-gradient(135deg, #0f1f3d 0%, #0a1f35 100%); padding: 20px 28px; display: flex; align-items: center; gap: 16px; }
+  .card-num { font-family: 'DM Serif Display', serif; font-size: 36px; color: var(--gold); line-height: 1; min-width: 44px; }
+  .card-title-block { flex: 1; }
+  .card-label { font-family: 'Lato', sans-serif; font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: rgba(255,255,255,0.35); margin-bottom: 2px; }
+  .card-theme { font-family: 'Noto Serif KR', serif; font-size: 16px; font-weight: 700; color: #ffffff; }
+  .card-thinker { font-family: 'Lato', sans-serif; font-size: 11px; color: rgba(200,170,255,0.7); letter-spacing: 1px; margin-top: 3px; }
+  .card-body { padding: 28px; }
+  .ko-text { background: #f5f2ea; border-radius: 3px; padding: 22px 24px; margin-bottom: 20px; border-left: 3px solid var(--accent-purple); }
+  .ko-text p { font-family: 'Noto Serif KR', serif; font-size: 15px; color: var(--text-dark); line-height: 2.1; margin-bottom: 10px; }
+  .ko-text p:last-child { margin-bottom: 0; }
+  .en-text { background: #eef4fb; border-radius: 3px; padding: 20px 24px; margin-bottom: 20px; border-left: 3px solid var(--accent-blue); }
+  .en-label { font-family: 'Lato', sans-serif; font-size: 9px; letter-spacing: 3px; text-transform: uppercase; color: var(--accent-blue); margin-bottom: 8px; font-weight: 700; }
+  .en-text p { font-family: 'Lato', sans-serif; font-size: 14px; line-height: 1.9; color: #2c3e60; }
+  .vocab-section { border-top: 1px solid var(--light-gray); padding-top: 20px; margin-top: 4px; }
+  .vocab-label { font-family: 'Lato', sans-serif; font-size: 9px; letter-spacing: 3px; text-transform: uppercase; color: var(--mid-gray); margin-bottom: 12px; font-weight: 700; }
+  .vocab-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 8px; }
+  .vocab-item { background: #f0ece2; border-radius: 3px; padding: 8px 12px; }
+  .vocab-word { font-family: 'Noto Sans KR', sans-serif; font-size: 13px; font-weight: 700; color: var(--navy); }
+  .vocab-def { font-family: 'Noto Sans KR', sans-serif; font-size: 11.5px; color: var(--mid-gray); line-height: 1.5; margin-top: 2px; }
+  .main-idea { background: linear-gradient(135deg, #0f1f3d 0%, #0a1f35 100%); border-radius: 3px; padding: 16px 22px; margin-top: 20px; display: flex; gap: 14px; align-items: flex-start; }
+  .main-idea-icon { font-size: 18px; line-height: 1; margin-top: 2px; flex-shrink: 0; }
+  .main-idea-label { font-family: 'Lato', sans-serif; font-size: 9px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); margin-bottom: 5px; font-weight: 700; }
+  .main-idea-text { font-family: 'Noto Sans KR', sans-serif; font-size: 13.5px; color: rgba(255,255,255,0.9); line-height: 1.7; }
+  .reading-log { display: flex; gap: 24px; margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--light-gray); }
+  .log-box { display: flex; align-items: center; gap: 8px; font-family: 'Lato', sans-serif; font-size: 11px; color: var(--mid-gray); letter-spacing: 1px; }
+  .log-box span { background: white; border: 1px solid var(--light-gray); border-radius: 2px; padding: 3px 32px; font-size: 11px; color: #ccc; }
+  .back-cover { background: linear-gradient(135deg, #0f1f3d 0%, #0a1f35 100%); padding: 80px 40px; text-align: center; color: rgba(255,255,255,0.4); }
+  .back-cover .logo { font-family: 'DM Serif Display', serif; font-size: 32px; color: var(--gold); margin-bottom: 8px; }
+  .back-cover p { font-family: 'Lato', sans-serif; font-size: 12px; letter-spacing: 2px; line-height: 1.9; }
+  @media (max-width: 600px) { .container { padding: 40px 20px 80px; } .card-body { padding: 20px; } .vocab-grid { grid-template-columns: 1fr; } .reading-log { flex-direction: column; gap: 8px; } }
+</style>
+</head>
+<body>
+<div class="cover">
+  <div class="cover-stars"></div>
+  <div class="cover-badge">Phillips Leaders Academy</div>
+  <div class="cover-icon">🤖</div>
+  <div class="cover-vol">Vol.5</div>
+  <h1 class="cover-title-ko">중등 <span>독해</span> 연습 자료</h1>
+  <p class="cover-topic">AI · 기술 · 사회 · AI &amp; Technology</p>
+  <p class="cover-subtitle">Advanced Middle School Reading Comprehension</p>
+  <div class="cover-divider"></div>
+  <p class="cover-school">Phillips Leaders Academy</p>
+  <p class="cover-date">2025</p>
+</div>
+<div class="section-header">
+  <h2>AI · 기술 · 사회 독해 지문</h2>
+  <p>Philosophy · Ethics · Critical Thinking · Vol. 5</p>
+</div>
+<div class="container">
+<!-- 01 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">01</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">인공지능이란 무엇인가 · What Is Artificial Intelligence?</div><div class="card-thinker">AI Fundamentals / 인공지능 기초</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>인공지능(AI)이란 인간의 지능적 행동, 즉 학습, 추론, 문제 해결, 언어 이해, 인식 등을 컴퓨터가 흉내 내도록 만드는 기술이다. 1956년 존 매카시가 처음 이 용어를 사용한 이후, AI는 수십 년에 걸쳐 발전해 왔다.</p><p>AI는 크게 두 가지로 나뉜다. 특정 과제만 수행할 수 있는 "약한 AI(Narrow AI)"와, 인간처럼 다양한 분야에서 스스로 생각하고 행동할 수 있는 "강한 AI(General AI)"이다. 현재 우리가 사용하는 AI는 대부분 약한 AI이다. 번역, 바둑, 이미지 인식 등 특정 분야에서는 인간을 뛰어넘지만, 인간처럼 유연하게 사고하지는 못한다.</p><p>AI의 발전은 데이터의 폭발적 증가, 컴퓨터 연산 능력의 향상, 그리고 기계 학습(머신러닝) 알고리즘의 발전에 힘입어 급속도로 이루어지고 있다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Artificial Intelligence (AI) refers to technology that enables computers to imitate intelligent human behavior — learning, reasoning, problem solving, language understanding, and perception. Since John McCarthy first coined the term in 1956, AI has developed over decades. AI is broadly divided into "Narrow AI," which performs only specific tasks, and "General AI," which can think and act flexibly across many domains like a human. Most AI we use today is Narrow AI — surpassing humans in specific areas such as translation, Go, and image recognition, yet unable to reason as flexibly. AI's rapid advancement is driven by the explosive growth of data, improvements in computing power, and breakthroughs in machine learning algorithms.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">인공지능(AI)</div><div class="vocab-def">인간의 지적 능력을 컴퓨터로 구현하는 기술</div></div>
+      <div class="vocab-item"><div class="vocab-word">약한 AI(Narrow AI)</div><div class="vocab-def">특정 과제만 수행 가능한 현재의 AI 형태</div></div>
+      <div class="vocab-item"><div class="vocab-word">강한 AI(General AI)</div><div class="vocab-def">인간처럼 다양한 분야에서 유연하게 사고하는 이상적 AI</div></div>
+      <div class="vocab-item"><div class="vocab-word">머신러닝(machine learning)</div><div class="vocab-def">데이터를 통해 스스로 학습하는 AI 알고리즘</div></div>
+      <div class="vocab-item"><div class="vocab-word">추론(reasoning)</div><div class="vocab-def">주어진 정보에서 논리적 결론을 이끌어 내는 과정</div></div>
+      <div class="vocab-item"><div class="vocab-word">알고리즘(algorithm)</div><div class="vocab-def">문제를 해결하기 위한 단계적 절차나 규칙의 집합</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">인공지능은 인간의 지적 능력을 모방하는 기술로, 현재는 특정 과제에 특화된 약한 AI가 주를 이루며 빠르게 발전하고 있다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 02 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">02</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">기계는 생각할 수 있는가 · Can Machines Think?</div><div class="card-thinker">Alan Turing / 앨런 튜링</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>1950년, 수학자 앨런 튜링은 "기계는 생각할 수 있는가?"라는 질문을 던지며 AI의 역사를 열었다. 그는 이 질문에 직접 답하는 대신, "모방 게임(Imitation Game)"을 제안했다. 심사관이 컴퓨터와 인간 모두와 텍스트로 대화하면서 둘을 구별하지 못한다면, 그 컴퓨터는 지능적이라고 볼 수 있다는 것이다.</p><p>이것이 바로 "튜링 테스트(Turing Test)"이다. 이 기준은 오늘날에도 AI 연구의 이정표로 남아 있다. 2014년 유진 구스트만이라는 챗봇이 처음으로 튜링 테스트를 통과했다고 알려졌으나, 논란이 있다.</p><p>그러나 튜링 테스트에는 한계도 있다. 인간처럼 보이는 것이 곧 생각하는 것을 의미하지는 않기 때문이다. 겉모습만 흉내 내는 것과 진정한 이해는 다르다는 비판이 이어진다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>In 1950, mathematician Alan Turing opened the history of AI by asking "Can machines think?" Rather than answering directly, he proposed the "Imitation Game": if an interrogator conversing via text with both a computer and a human cannot tell them apart, the computer may be considered intelligent. This became the "Turing Test," which remains a landmark in AI research. In 2014, a chatbot called Eugene Goostman reportedly passed the Turing Test — though with controversy. However, the test has limitations: appearing human does not necessarily mean thinking. The criticism continues that imitating the surface and genuine understanding are entirely different things.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">튜링 테스트(Turing Test)</div><div class="vocab-def">기계가 인간과 구별되지 않으면 지능적이라고 보는 기준</div></div>
+      <div class="vocab-item"><div class="vocab-word">모방 게임(Imitation Game)</div><div class="vocab-def">기계가 인간을 흉내 내는 능력으로 지능을 평가하는 방식</div></div>
+      <div class="vocab-item"><div class="vocab-word">챗봇(chatbot)</div><div class="vocab-def">텍스트로 대화하는 AI 프로그램</div></div>
+      <div class="vocab-item"><div class="vocab-word">이정표(landmark)</div><div class="vocab-def">특정 분야의 역사에서 중요한 기준점이 되는 사건이나 성과</div></div>
+      <div class="vocab-item"><div class="vocab-word">이해(understanding)</div><div class="vocab-def">내용의 의미를 진정으로 파악하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">심사관(interrogator)</div><div class="vocab-def">테스트에서 판단을 내리는 역할을 하는 사람</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">튜링 테스트는 기계의 지능을 평가하는 역사적 기준이지만, 표면적 모방과 진정한 이해의 차이라는 한계가 있다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 03 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">03</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">딥러닝과 신경망 · Deep Learning and Neural Networks</div><div class="card-thinker">AI Technology / AI 기술</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>딥러닝(Deep Learning)은 인간의 뇌 구조에서 영감을 받은 "인공 신경망(Artificial Neural Network)"을 여러 층으로 쌓아 만든 기술이다. 마치 아이가 수많은 사진을 보며 고양이와 개를 구별하듯, 딥러닝 모델은 방대한 데이터를 통해 스스로 패턴을 학습한다.</p><p>신경망은 입력층, 은닉층, 출력층으로 구성된다. 데이터가 입력되면 은닉층에서 수많은 연산이 이루어지고, 최종적으로 출력층에서 답이 나온다. 층이 많을수록("깊을수록") 더 복잡한 패턴을 학습할 수 있다.</p><p>딥러닝은 이미지 인식, 음성 인식, 자연어 처리 등에서 혁명적인 성과를 냈다. 2012년 구글의 딥러닝 시스템이 고양이를 인식하는 데 성공하면서 AI 붐이 시작되었다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Deep learning is a technology built by stacking multiple layers of artificial neural networks, inspired by the structure of the human brain. Just as a child learns to distinguish cats from dogs by seeing many pictures, a deep learning model learns patterns on its own from vast data. A neural network consists of an input layer, hidden layers, and an output layer. The more layers ("deeper") the network has, the more complex patterns it can learn. Deep learning has produced revolutionary results in image recognition, speech recognition, and natural language processing. A major AI boom began when Google's deep learning system successfully recognized cats in 2012.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">딥러닝(deep learning)</div><div class="vocab-def">다층 인공 신경망을 사용해 데이터에서 패턴을 학습하는 기술</div></div>
+      <div class="vocab-item"><div class="vocab-word">인공 신경망(neural network)</div><div class="vocab-def">인간 뇌의 신경세포 연결 구조를 모방한 컴퓨터 모델</div></div>
+      <div class="vocab-item"><div class="vocab-word">은닉층(hidden layer)</div><div class="vocab-def">입력과 출력 사이에서 데이터를 처리하는 신경망의 중간 층</div></div>
+      <div class="vocab-item"><div class="vocab-word">이미지 인식(image recognition)</div><div class="vocab-def">AI가 사진이나 그림에서 사물을 식별하는 기술</div></div>
+      <div class="vocab-item"><div class="vocab-word">자연어 처리(NLP)</div><div class="vocab-def">AI가 인간의 언어를 이해하고 생성하는 기술</div></div>
+      <div class="vocab-item"><div class="vocab-word">패턴(pattern)</div><div class="vocab-def">데이터에서 반복되거나 규칙적으로 나타나는 구조나 특징</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">딥러닝은 다층 신경망으로 방대한 데이터에서 스스로 패턴을 학습하며, 이미지·언어 인식 등에서 혁명적 성과를 냈다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 04 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">04</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">ChatGPT와 대형 언어 모델 · ChatGPT and Large Language Models</div><div class="card-thinker">Generative AI / 생성형 AI</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>2022년 11월, OpenAI가 출시한 ChatGPT는 전 세계적으로 AI 열풍을 불러일으켰다. ChatGPT는 "대형 언어 모델(LLM, Large Language Model)"을 기반으로 한다. LLM은 수천억 개의 텍스트 데이터로 학습하여, 다음에 올 단어를 예측하는 방식으로 자연스러운 문장을 생성한다.</p><p>ChatGPT는 질문에 답하고, 글을 쓰고, 코드를 작성하고, 번역하는 등 다양한 작업을 수행할 수 있다. 출시 5일 만에 100만 명, 두 달 만에 1억 명의 사용자를 확보하며 역사상 가장 빠르게 성장한 서비스가 되었다.</p><p>그러나 LLM은 완벽하지 않다. "환각(hallucination)" 현상, 즉 사실과 다른 정보를 자신 있게 제공하는 문제가 있다. 또한 학습 데이터의 편향이 그대로 반영될 수 있다는 우려도 있다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>In November 2022, ChatGPT sparked a global AI craze. Based on a Large Language Model (LLM) trained on hundreds of billions of text data, it generates natural sentences by predicting what word comes next. ChatGPT can answer questions, write essays, generate code, and translate. It reached one million users in five days and 100 million in two months — the fastest-growing service in history. However, LLMs are not perfect: "hallucination" — confidently providing inaccurate information — is a key problem, and biases in training data may be reflected in outputs.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">대형 언어 모델(LLM)</div><div class="vocab-def">대규모 텍스트 데이터로 학습하여 언어를 생성하는 AI 모델</div></div>
+      <div class="vocab-item"><div class="vocab-word">생성형 AI(Generative AI)</div><div class="vocab-def">텍스트, 이미지 등 새로운 콘텐츠를 생성하는 AI</div></div>
+      <div class="vocab-item"><div class="vocab-word">환각(hallucination)</div><div class="vocab-def">AI가 사실과 다른 정보를 자신 있게 제공하는 현상</div></div>
+      <div class="vocab-item"><div class="vocab-word">편향(bias)</div><div class="vocab-def">데이터나 알고리즘에서 특정 방향으로 치우친 경향</div></div>
+      <div class="vocab-item"><div class="vocab-word">예측(prediction)</div><div class="vocab-def">주어진 정보를 바탕으로 다음에 올 것을 미리 추정하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">출시(launch)</div><div class="vocab-def">새로운 제품이나 서비스를 처음으로 시장에 내놓는 것</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">ChatGPT는 LLM 기반의 생성형 AI로 전 세계적 AI 열풍을 이끌었지만, 환각과 편향이라는 한계도 지닌다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 05 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">05</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">AI와 일자리의 미래 · AI and the Future of Work</div><div class="card-thinker">Economics & Society / 경제·사회</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>AI가 인간의 일자리를 빼앗을 것인가? 이것은 오늘날 가장 뜨거운 논쟁 중 하나이다. 맥킨지 글로벌 연구소에 따르면, 2030년까지 전 세계 노동자의 최대 30%가 AI와 자동화로 인해 직업을 바꿔야 할 수 있다.</p><p>반복적이고 규칙적인 업무는 특히 자동화에 취약하다. 제조 라인 작업, 데이터 입력, 콜센터 상담 등이 대표적이다. 반면 창의성, 공감 능력, 복잡한 판단이 필요한 직업은 AI가 대체하기 어렵다.</p><p>그러나 역사를 보면, 기술 혁명은 일자리를 없애는 동시에 새로운 일자리를 만들어 왔다. AI 시대에도 AI를 관리하고, 윤리를 감독하고, 창의적으로 협력하는 새로운 역할이 요구될 것이다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Will AI take human jobs? According to the McKinsey Global Institute, up to 30% of the global workforce may need to change occupations by 2030. Repetitive, routine tasks are especially vulnerable — assembly line work, data entry, and call center services. Jobs requiring creativity, empathy, and complex judgment are harder to replace. Yet history shows technological revolutions both eliminate and create jobs. In the AI era, new roles will be needed to manage AI, oversee ethics, and collaborate creatively.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">자동화(automation)</div><div class="vocab-def">기계나 AI가 인간의 반복적 업무를 대신 수행하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">취약하다(vulnerable)</div><div class="vocab-def">특정 위협이나 변화에 쉽게 영향을 받는 상태</div></div>
+      <div class="vocab-item"><div class="vocab-word">기술 혁명(technological revolution)</div><div class="vocab-def">새로운 기술이 사회와 경제를 근본적으로 변화시키는 현상</div></div>
+      <div class="vocab-item"><div class="vocab-word">공감 능력(empathy)</div><div class="vocab-def">타인의 감정과 처지를 이해하고 느끼는 능력</div></div>
+      <div class="vocab-item"><div class="vocab-word">감독(oversight)</div><div class="vocab-def">일이 올바르게 이루어지도록 지켜보고 관리하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">협력(collaboration)</div><div class="vocab-def">두 주체가 공동 목표를 위해 함께 일하는 것</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI는 반복적 일자리를 위협하지만, 역사적으로 기술 혁명은 새로운 일자리를 창출해 왔으며 AI 시대도 새로운 역할을 요구할 것이다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 06 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">06</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">AI 편향과 차별 · AI Bias and Discrimination</div><div class="card-thinker">AI Ethics / AI 윤리</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>2015년, 구글의 사진 앱이 흑인 사용자의 사진을 "고릴라"로 분류하는 사건이 발생했다. AI 시스템이 인종 차별적 편향을 그대로 재현한 것이다. 이처럼 AI는 학습 데이터에 존재하는 편향을 그대로 흡수하고 증폭시킨다.</p><p>미국에서 사용된 형사 사법 AI 시스템 "컴파스(COMPAS)"는 흑인 피의자에게 재범 위험이 높다는 판정을 백인보다 두 배 이상 내렸다는 연구 결과가 있다. AI 편향은 채용, 대출 승인, 의료 진단 등 삶의 중요한 영역에 영향을 미친다.</p><p>따라서 AI 시스템의 공정성을 검증하고, 다양한 배경을 가진 사람들이 AI 개발에 참여하는 것이 필수적이다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>In 2015, Google's photo app classified images of Black users as "gorillas" — an AI reproducing racist bias. The criminal justice AI "COMPAS" flagged Black defendants as high recidivism risks at more than twice the rate of white defendants. AI bias affects hiring, loan approval, and medical diagnosis. It is therefore essential to audit AI systems for fairness and ensure people from diverse backgrounds participate in AI development.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">편향(bias)</div><div class="vocab-def">한쪽으로 치우쳐 공정하지 않은 경향이나 오류</div></div>
+      <div class="vocab-item"><div class="vocab-word">증폭(amplify)</div><div class="vocab-def">원래보다 더 크게 늘리거나 강화하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">형사 사법(criminal justice)</div><div class="vocab-def">범죄와 처벌에 관한 법적 체계와 제도</div></div>
+      <div class="vocab-item"><div class="vocab-word">재범(recidivism)</div><div class="vocab-def">범죄를 저지른 사람이 다시 범죄를 저지르는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">공정성(fairness)</div><div class="vocab-def">모든 사람을 동등하게 대우하고 차별하지 않는 성질</div></div>
+      <div class="vocab-item"><div class="vocab-word">검증(audit)</div><div class="vocab-def">시스템이나 결과가 올바른지 확인하고 평가하는 것</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI는 학습 데이터의 편향을 흡수·증폭시켜 차별적 결과를 낳을 수 있으므로, 공정성 검증과 다양성 확보가 필수적이다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 07 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">07</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">딥페이크와 허위 정보 · Deepfakes and Misinformation</div><div class="card-thinker">Digital Media / 디지털 미디어</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>딥페이크(deepfake)란 AI를 이용해 사람의 얼굴이나 목소리를 조작한 가짜 영상이나 음성을 만드는 기술이다. 처음에는 영화 특수 효과에 활용되었지만, 이제는 심각한 사회 문제가 되었다.</p><p>정치인의 발언을 조작하거나, 유명인의 얼굴을 이용한 불법 영상을 만들거나, 선거에 개입하는 가짜 뉴스를 퍼뜨리는 데 딥페이크가 사용된다. 2024년 미국 대선에서도 AI가 생성한 가짜 오디오가 유권자를 혼란스럽게 했다.</p><p>딥페이크는 "보는 것이 믿는 것이다(Seeing is believing)"라는 오랜 신뢰를 무너뜨린다. 미디어 리터러시(media literacy) 교육이 그 어느 때보다 중요해졌다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Deepfakes — AI-manipulated videos or audio clips — began in movie special effects but have become a serious social problem. They are used to fabricate politicians' statements, create illegal videos, and spread election misinformation. AI-generated fake audio confused voters in the 2024 US election. Deepfakes undermine the age-old trust of "seeing is believing," making media literacy education more vital than ever.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">딥페이크(deepfake)</div><div class="vocab-def">AI로 얼굴이나 목소리를 조작한 가짜 영상·음성</div></div>
+      <div class="vocab-item"><div class="vocab-word">허위 정보(misinformation)</div><div class="vocab-def">사실과 다르거나 의도적으로 조작된 정보</div></div>
+      <div class="vocab-item"><div class="vocab-word">선거 개입(election interference)</div><div class="vocab-def">외부 세력이 선거 결과에 부당하게 영향을 미치려는 행위</div></div>
+      <div class="vocab-item"><div class="vocab-word">미디어 리터러시(media literacy)</div><div class="vocab-def">미디어 정보를 비판적으로 분석하고 평가하는 능력</div></div>
+      <div class="vocab-item"><div class="vocab-word">탐지(detection)</div><div class="vocab-def">숨겨진 것이나 문제를 찾아내는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">조작(manipulation)</div><div class="vocab-def">사실이나 내용을 의도적으로 바꾸거나 왜곡하는 것</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">딥페이크는 시각적 신뢰를 무너뜨리는 심각한 사회 문제이며, 이에 맞서는 탐지 기술과 미디어 리터러시 교육이 필요하다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 08 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">08</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">자율 주행 자동차 · Self-Driving Cars</div><div class="card-thinker">Autonomous Vehicles / 자율주행 기술</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>자율 주행 자동차는 AI, 센서, 카메라, 레이더 등을 이용해 인간의 개입 없이 스스로 운전하는 차량이다. 미국 자동차공학회(SAE)는 자율 주행 수준을 0~5단계로 나누었다. 레벨 5는 완전 자율 주행으로, 어떤 상황에서도 인간이 전혀 개입하지 않아도 된다.</p><p>자율 주행이 보편화되면 교통사고의 90% 이상을 차지하는 인간의 실수를 줄이고, 교통 체증을 해소하며, 고령자와 장애인의 이동권을 보장할 수 있다.</p><p>그러나 윤리적 딜레마도 있다. 사고가 불가피한 상황에서 AI는 누구를 보호해야 하는가? 탑승자인가, 보행자인가? 이 "트롤리 문제"의 현실 버전은 아직 명확한 답이 없다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Self-driving cars use AI, sensors, cameras, and radar to drive without human intervention. The SAE classifies autonomy from Level 0 to Level 5 (full autonomy). Widespread adoption could reduce accidents, ease congestion, and guarantee mobility for the elderly and disabled. Yet the ethical dilemma remains: when an accident is unavoidable, should AI protect the passenger or the pedestrian? This real-world trolley problem has no clear answer yet.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">자율 주행(autonomous driving)</div><div class="vocab-def">AI가 스스로 판단하며 인간의 개입 없이 운전하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">센서(sensor)</div><div class="vocab-def">주변 환경의 물리적 정보를 감지하는 장치</div></div>
+      <div class="vocab-item"><div class="vocab-word">이동권(mobility rights)</div><div class="vocab-def">누구나 자유롭게 이동할 수 있는 권리</div></div>
+      <div class="vocab-item"><div class="vocab-word">윤리적 딜레마(ethical dilemma)</div><div class="vocab-def">도덕적으로 서로 충돌하는 선택 앞에서 결정하기 어려운 상황</div></div>
+      <div class="vocab-item"><div class="vocab-word">불가피한(unavoidable)</div><div class="vocab-def">피할 수 없는, 반드시 일어나게 되어 있는</div></div>
+      <div class="vocab-item"><div class="vocab-word">교통 체증(traffic congestion)</div><div class="vocab-def">도로에 차량이 많아 이동이 지연되는 상태</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">자율 주행 자동차는 안전성·이동권 향상의 잠재력을 갖지만, 사고 상황에서의 윤리적 판단이라는 미해결 과제를 안고 있다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 09 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">09</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">AI와 의료 혁명 · AI and the Medical Revolution</div><div class="card-thinker">Healthcare AI / 의료 AI</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>AI는 의료 분야에서 혁명적인 변화를 이끌고 있다. 구글의 DeepMind가 개발한 AlphaFold는 단백질의 3D 구조를 예측하는 데 성공하여 신약 개발의 속도를 획기적으로 높였다. 이 성과는 2024년 노벨 화학상을 받았다.</p><p>AI는 암 진단에서도 놀라운 능력을 보인다. 피부암, 유방암, 안과 질환의 경우, AI의 진단 정확도가 전문의를 뛰어넘는다는 연구 결과가 여럿 나왔다. AI는 수천 장의 의료 영상을 빠르게 분석하여 미세한 이상을 발견할 수 있다.</p><p>그러나 AI 의료의 도입에는 신중함이 필요하다. AI가 틀렸을 때의 책임은 누가 지는가? 환자의 데이터 프라이버시는 어떻게 보호하는가?</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>AI is driving revolutionary change in medicine. DeepMind's AlphaFold predicted 3D protein structures, dramatically accelerating drug development and winning the 2024 Nobel Prize in Chemistry. AI diagnostic accuracy for skin cancer, breast cancer, and eye diseases surpasses specialists in multiple studies. However, adoption requires caution: who bears responsibility when AI is wrong? How is patient data privacy protected?</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">단백질 구조(protein structure)</div><div class="vocab-def">단백질을 구성하는 아미노산의 3차원적 배열</div></div>
+      <div class="vocab-item"><div class="vocab-word">신약 개발(drug development)</div><div class="vocab-def">새로운 의약품을 연구하고 개발하는 과정</div></div>
+      <div class="vocab-item"><div class="vocab-word">진단 정확도(diagnostic accuracy)</div><div class="vocab-def">질병을 올바르게 판별하는 비율</div></div>
+      <div class="vocab-item"><div class="vocab-word">의료 영상(medical imaging)</div><div class="vocab-def">X선, MRI 등 신체 내부를 시각화한 사진이나 영상</div></div>
+      <div class="vocab-item"><div class="vocab-word">프라이버시(privacy)</div><div class="vocab-def">개인 정보를 외부에 공개하지 않고 보호받을 권리</div></div>
+      <div class="vocab-item"><div class="vocab-word">책임(accountability)</div><div class="vocab-def">결과에 대해 지는 도덕적·법적 의무</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI는 단백질 구조 예측과 암 진단 등 의료 분야에서 혁명적 성과를 내고 있지만, 책임과 프라이버시 문제에 대한 신중한 접근이 필요하다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 10 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">10</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">AI 거버넌스와 규제 · AI Governance and Regulation</div><div class="card-thinker">Policy & Law / 정책·법</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>AI가 빠르게 발전하면서, 이를 어떻게 규제할 것인지가 전 세계적 과제가 되었다. 2024년, 유럽연합(EU)은 세계 최초의 포괄적 AI 규제법인 "AI 법(AI Act)"을 통과시켰다. 이 법은 AI 시스템을 위험 수준에 따라 분류하고, 고위험 AI에 대해 엄격한 투명성과 안전 기준을 요구한다.</p><p>예를 들어, 채용, 교육, 의료, 형사 사법 등에 사용되는 AI는 "고위험"으로 분류되어 강력한 감독을 받는다. 반면, 얼굴 인식을 이용한 대중 감시는 원칙적으로 금지된다.</p><p>미국은 EU보다 규제에 소극적이며, 자율 규제와 혁신 촉진을 강조한다. AI 거버넌스를 둘러싼 각국의 접근 방식 차이는 "AI 규제의 지정학"을 만들어 내고 있다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>In 2024, the EU passed the world's first comprehensive AI regulation, the "AI Act," classifying AI by risk level and imposing strict standards on high-risk systems. AI used in hiring, education, healthcare, and criminal justice is classified as high-risk; mass facial recognition surveillance is in principle banned. The US emphasizes self-regulation. Divergent approaches are creating a "geopolitics of AI regulation."</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">거버넌스(governance)</div><div class="vocab-def">특정 분야를 관리하고 운영하는 체계와 원칙</div></div>
+      <div class="vocab-item"><div class="vocab-word">규제(regulation)</div><div class="vocab-def">법이나 규칙으로 특정 행동이나 산업을 통제하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">투명성(transparency)</div><div class="vocab-def">AI 시스템의 작동 방식과 결정 근거를 공개하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">대중 감시(mass surveillance)</div><div class="vocab-def">정부나 기관이 대규모로 시민을 관찰하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">자율 규제(self-regulation)</div><div class="vocab-def">외부 법률 없이 기업이나 산업 스스로 규칙을 정하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">지정학(geopolitics)</div><div class="vocab-def">지리적 요소가 국제 정치와 전략에 미치는 영향</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">EU의 AI 법을 중심으로 AI 규제가 본격화되고 있지만, 각국의 접근 방식 차이가 AI 거버넌스의 지정학을 형성하고 있다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 11 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">11</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">AI와 창의성 · AI and Creativity</div><div class="card-thinker">Creative AI / 창의적 AI</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>AI가 그림을 그리고, 음악을 작곡하고, 소설을 쓰는 시대가 왔다. DALL-E, Midjourney 같은 AI 이미지 생성 도구는 텍스트 설명만으로 사진 같은 이미지를 만들어낸다. 예술가들은 두 가지 상반된 반응을 보인다. 한편에서는 AI를 새로운 창의적 도구로 활용하여 작업의 영역을 확장한다. 다른 한편에서는 AI가 인간 예술가의 작품을 무단으로 학습하여 생계를 위협한다고 비판한다.</p><p>AI의 창의성은 진정한 창의성인가? 철학자들은 AI는 기존 데이터의 패턴을 조합할 뿐, 인간처럼 감정과 경험에서 우러나온 창의성을 갖지는 못한다고 주장한다. 그러나 AI의 결과물이 인간에게 감동을 준다면, 그것을 예술이 아니라고 할 수 있는가?</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>AI tools like DALL-E and Midjourney generate photorealistic images from text alone. Artists show two contrasting responses: some embrace AI as a new creative tool; others criticize it for training on human works without consent, threatening livelihoods. Philosophers argue AI merely recombines patterns from existing data, lacking creativity rooted in human emotion and experience. Yet if AI's output moves humans, can it be denied the status of art?</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">생성형 AI</div><div class="vocab-def">텍스트·이미지·음악 등 새로운 콘텐츠를 생성하는 AI</div></div>
+      <div class="vocab-item"><div class="vocab-word">무단 학습</div><div class="vocab-def">저작권자의 허락 없이 작품을 AI 학습에 사용하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">창의성(creativity)</div><div class="vocab-def">새롭고 독창적인 아이디어나 작품을 만들어 내는 능력</div></div>
+      <div class="vocab-item"><div class="vocab-word">조합(recombination)</div><div class="vocab-def">기존 요소들을 새로운 방식으로 합치는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">생계(livelihood)</div><div class="vocab-def">생활을 유지하는 데 필요한 수입이나 직업</div></div>
+      <div class="vocab-item"><div class="vocab-word">감동(moving)</div><div class="vocab-def">깊은 감정적 반응을 불러일으키는 것</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI의 창의성은 새로운 가능성을 열지만, 예술가의 권리 침해와 AI 창의성의 본질에 대한 논쟁을 낳고 있다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 12 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">12</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">AI와 교육의 변화 · AI Transforming Education</div><div class="card-thinker">EdTech / 교육 기술</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>ChatGPT의 등장 이후, 교육 현장은 큰 혼란에 빠졌다. 학생들이 AI를 이용해 과제를 대신 제출하는 문제가 급증하면서 많은 학교가 AI 사용을 금지했다. Khan Academy의 AI 튜터 "Khanmigo"는 학생 각자의 수준에 맞는 개인 맞춤형 학습을 제공한다. AI는 학생이 어디서 막히는지 파악하고, 적절한 피드백을 즉시 제공할 수 있다.</p><p>그러나 AI에 지나치게 의존하면 비판적 사고력, 글쓰기 능력, 문제 해결 능력이 저하될 수 있다. 교육의 목적이 단순한 정답 생성이 아니라 사고 과정 자체에 있기 때문이다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Since ChatGPT's emergence, many schools banned AI as students submitted AI-generated work. Khan Academy's "Khanmigo" delivers personalized learning and immediate feedback — addressing the challenge of individually tutoring 30 students simultaneously. However, over-reliance on AI may weaken critical thinking and problem-solving, since education's goal lies in the thinking process itself, not just correct answers.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">개인 맞춤형 학습</div><div class="vocab-def">학생 개개인의 수준과 필요에 맞게 조정된 학습 방식</div></div>
+      <div class="vocab-item"><div class="vocab-word">AI 튜터</div><div class="vocab-def">AI가 학생을 개인 지도하는 교육 도구</div></div>
+      <div class="vocab-item"><div class="vocab-word">비판적 사고력</div><div class="vocab-def">정보를 분석하고 독립적으로 판단하는 능력</div></div>
+      <div class="vocab-item"><div class="vocab-word">의존(dependence)</div><div class="vocab-def">스스로 해결하지 않고 외부에 기대는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">피드백(feedback)</div><div class="vocab-def">수행 결과에 대한 평가와 개선 방향 제시</div></div>
+      <div class="vocab-item"><div class="vocab-word">사고 과정</div><div class="vocab-def">문제를 인식하고 해결책을 찾아가는 정신적 과정</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI는 개인 맞춤형 교육의 가능성을 열지만, AI 과의존이 비판적 사고력을 약화시킬 수 있다는 교육적 과제도 안고 있다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 13 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">13</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">자율 무기와 AI 윤리 · Autonomous Weapons and AI Ethics</div><div class="card-thinker">Military AI / 군사 AI</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>AI는 이제 전쟁터에도 등장했다. "자율 무기(lethal autonomous weapons)"는 인간의 개입 없이 스스로 표적을 식별하고 공격할 수 있다. 자율 무기의 가장 큰 문제는 도덕적 책임의 공백이다. AI가 민간인을 잘못 공격했을 때, 누가 책임을 지는가?</p><p>2023년, 수천 명의 AI 전문가들이 AI 무기 개발 중단을 요구하는 공개서한에 서명했다. 그러나 각국 군사 강국들의 AI 무기 경쟁은 계속되고 있다. 전통적 국제 인도법은 이 상황을 상정하지 않았다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>"Lethal autonomous weapons" can identify and engage targets without human intervention. The greatest problem is a vacuum of moral accountability. Thousands of AI experts signed an open letter calling for a halt to AI weapons development in 2023, yet the AI arms race continues. Traditional international humanitarian law was not designed for this scenario.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">자율 무기</div><div class="vocab-def">인간의 개입 없이 스스로 표적을 공격하는 AI 무기</div></div>
+      <div class="vocab-item"><div class="vocab-word">도덕적 책임의 공백</div><div class="vocab-def">잘못된 결과에 대해 누구도 명확하게 책임지지 않는 상황</div></div>
+      <div class="vocab-item"><div class="vocab-word">국제 인도법</div><div class="vocab-def">전쟁에서 민간인 보호를 규정하는 국제법</div></div>
+      <div class="vocab-item"><div class="vocab-word">표적(target)</div><div class="vocab-def">공격이나 행동의 대상</div></div>
+      <div class="vocab-item"><div class="vocab-word">공개서한</div><div class="vocab-def">특정 문제에 대한 의견을 공개적으로 알리기 위해 쓴 편지</div></div>
+      <div class="vocab-item"><div class="vocab-word">AI 무기 경쟁</div><div class="vocab-def">국가들이 경쟁적으로 AI 무기를 개발하는 현상</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">자율 무기는 도덕적 책임의 공백과 국제법의 한계를 드러내며, AI 무기 경쟁의 윤리적·법적 규제가 시급하다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 14 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">14</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">AI와 감시 사회 · AI and the Surveillance Society</div><div class="card-thinker">Digital Surveillance / 디지털 감시</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>중국의 "사회 신용 시스템"은 AI와 안면 인식 기술을 이용해 시민의 행동을 평가하고 점수를 매긴다. 낮은 점수를 받은 사람은 항공권 구매나 대출이 제한된다. 서방 국가들도 AI 감시로부터 자유롭지 않다. 미국에서는 경찰이 안면 인식 AI를 수사에 활용하며, 흑인을 오인 체포하게 만드는 사례도 보고된다.</p><p>프라이버시는 단순한 개인적 편의가 아니라, 민주주의와 자유의 토대이다. 감시가 일상화될수록, 사람들은 자기 검열을 하고 자유롭게 표현하기를 꺼린다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>China's Social Credit System scores citizens' behavior using AI and facial recognition, restricting those with low scores. US police use facial recognition AI in investigations, leading to documented wrongful arrests. Privacy is the foundation of democracy and freedom. As surveillance normalizes, people self-censor and become reluctant to express themselves freely.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">사회 신용 시스템</div><div class="vocab-def">AI로 시민의 행동을 점수화하여 사회 참여를 통제하는 시스템</div></div>
+      <div class="vocab-item"><div class="vocab-word">안면 인식</div><div class="vocab-def">AI가 사람의 얼굴을 분석하여 신원을 확인하는 기술</div></div>
+      <div class="vocab-item"><div class="vocab-word">자기 검열</div><div class="vocab-def">외부 압력에 의해 스스로 표현을 억제하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">오인 체포</div><div class="vocab-def">잘못된 정보로 무고한 사람을 체포하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">민주주의의 토대</div><div class="vocab-def">민주주의 유지를 위해 반드시 보장되어야 하는 기본 조건</div></div>
+      <div class="vocab-item"><div class="vocab-word">감시(surveillance)</div><div class="vocab-def">개인의 행동을 지속적으로 관찰하고 기록하는 것</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI 기반 감시의 확산은 프라이버시를 침해하고 자기 검열을 유도하여 민주주의와 자유의 토대를 위협한다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 15 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">15</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">강화 학습과 알파고 · Reinforcement Learning and AlphaGo</div><div class="card-thinker">DeepMind / 딥마인드</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>2016년 3월, 구글 딥마인드의 AI "알파고"가 세계 최고의 바둑 기사 이세돌을 4:1로 이겼다. 알파고는 "강화 학습"이라는 방법으로 학습했다. AI는 수백만 번의 대국을 스스로 두며 보상을 통해 점점 더 나은 전략을 개발한다. 후속 버전인 알파고 제로는 인간의 기보를 전혀 학습하지 않고, 자기 자신과의 대국만으로 사흘 만에 알파고를 완벽히 능가했다.</p><p>이는 AI가 인간의 지식 없이도 스스로 최고 수준에 도달할 수 있음을 보여주었다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>In March 2016, AlphaGo defeated Go champion Lee Se-dol 4–1 using reinforcement learning — developing better strategies through rewards across millions of self-played games. AlphaGo Zero, learning no human game records at all, surpassed AlphaGo completely within three days by playing only against itself, demonstrating AI can reach peak levels without any human knowledge.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">강화 학습</div><div class="vocab-def">보상과 벌칙을 통해 AI가 최적 전략을 학습하는 방법</div></div>
+      <div class="vocab-item"><div class="vocab-word">바둑(Go)</div><div class="vocab-def">두 사람이 번갈아 돌을 놓아 영역을 차지하는 보드 게임</div></div>
+      <div class="vocab-item"><div class="vocab-word">시행착오</div><div class="vocab-def">여러 번 시도하고 실패하면서 올바른 방법을 찾는 과정</div></div>
+      <div class="vocab-item"><div class="vocab-word">보상(reward)</div><div class="vocab-def">강화 학습에서 올바른 행동에 주어지는 긍정적 신호</div></div>
+      <div class="vocab-item"><div class="vocab-word">기보</div><div class="vocab-def">바둑 대국의 수순을 기록한 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">능가하다(surpass)</div><div class="vocab-def">다른 것보다 더 뛰어난 수준에 이르다</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">알파고는 강화 학습으로 인간을 넘어섰으며, 알파고 제로는 인간 지식 없이도 AI 스스로 최고 수준에 도달할 수 있음을 보여주었다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 16 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">16</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">AI와 기후 변화 · AI and Climate Change</div><div class="card-thinker">Environmental AI / 환경 AI</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>AI는 기후 위기를 해결하는 강력한 도구가 될 수 있다. 구글은 AI를 이용해 데이터 센터의 냉각 시스템을 최적화하여 에너지 소비를 40% 줄였다. 구글 딥마인드의 GraphCast는 전통적 기상 모델보다 10배 빠르게 더 정확한 날씨 예측을 제공하여 폭풍·홍수에 대한 조기 경보를 가능하게 한다.</p><p>그러나 역설적이게도, AI 자체가 막대한 에너지를 소비한다. ChatGPT 한 번의 쿼리는 구글 검색보다 10배 이상의 에너지를 사용한다. AI 데이터 센터의 탄소 발자국이 늘어나는 것은 아이러니한 현실이다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Google used AI to cut data center energy use by 40%. DeepMind's GraphCast delivers accurate forecasts 10 times faster than traditional models, enabling early warnings for storms and floods. Yet paradoxically, a single ChatGPT query uses more than 10 times the energy of a Google search, making AI data centers' growing carbon footprint an ironic reality.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">재생 에너지</div><div class="vocab-def">태양광·풍력 등 자연에서 반복적으로 얻을 수 있는 에너지</div></div>
+      <div class="vocab-item"><div class="vocab-word">탄소 발자국</div><div class="vocab-def">특정 활동이 발생시키는 이산화탄소의 총량</div></div>
+      <div class="vocab-item"><div class="vocab-word">조기 경보</div><div class="vocab-def">재난이 발생하기 전에 미리 알리는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">역설적(paradoxical)</div><div class="vocab-def">표면상 모순처럼 보이는 상황이나 결과</div></div>
+      <div class="vocab-item"><div class="vocab-word">최적화</div><div class="vocab-def">효율을 최대화하도록 조정하는 과정</div></div>
+      <div class="vocab-item"><div class="vocab-word">기상 예측</div><div class="vocab-def">대기 데이터를 분석하여 미래 날씨를 예측하는 것</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI는 기후 변화 대응의 강력한 도구이지만, AI 자체의 에너지 소비라는 역설적인 과제도 함께 안고 있다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 17 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">17</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">AI와 저작권 · AI and Copyright</div><div class="card-thinker">Intellectual Property / 지적 재산권</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>2023년, 미국 저작권청은 AI가 독자적으로 생성한 작품은 저작권 보호를 받을 수 없다고 결정했다. 저작권은 인간의 창의적 표현을 보호하기 위한 것이기 때문이다. 게티이미지, 뉴욕타임스 등은 AI 기업들이 자사 콘텐츠를 무허가로 사용했다고 고소했다.</p><p>인간이 AI에게 상세한 지시를 내려 만든 작품의 저작권이 인간 창작자에게 귀속되는지는 아직 논쟁 중이다. AI와 저작권의 충돌은 앞으로 수년간 법적 논쟁의 중심이 될 것이다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>In 2023, the US Copyright Office ruled AI-generated works are ineligible for copyright protection — copyright exists to protect human creative expression. Getty Images and The New York Times sued AI companies for unauthorized use of content. Whether copyright for works produced by humans giving AI detailed instructions belongs to the human creator remains contested.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">저작권(copyright)</div><div class="vocab-def">창작물에 대해 만든 사람이 갖는 법적 독점 권리</div></div>
+      <div class="vocab-item"><div class="vocab-word">지적 재산권</div><div class="vocab-def">창작물·발명·디자인 등에 대한 법적 권리의 총칭</div></div>
+      <div class="vocab-item"><div class="vocab-word">귀속(attribution)</div><div class="vocab-def">권리나 책임이 특정 주체에게 속하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">무단 사용</div><div class="vocab-def">허락 없이 타인의 작품이나 데이터를 사용하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">소송(lawsuit)</div><div class="vocab-def">법원을 통해 분쟁을 해결하려는 법적 절차</div></div>
+      <div class="vocab-item"><div class="vocab-word">창의적 표현</div><div class="vocab-def">인간의 독창적 아이디어를 작품으로 나타낸 것</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI 생성 콘텐츠의 저작권 귀속과 무단 데이터 사용 문제는 법적으로 미해결된 중요한 쟁점이다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 18 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">18</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">AI 겨울과 AI 봄 · AI Winters and Springs</div><div class="card-thinker">History of AI / AI의 역사</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>AI의 역사는 기대와 실망이 반복된 역사이다. "AI 겨울"이란 AI에 대한 과도한 기대 이후, 기술적 한계가 드러나면서 투자와 관심이 급격히 줄어드는 시기를 말한다. 1970~80년대에 두 번의 AI 겨울이 있었다. 1980년대 "전문가 시스템"에 대한 기대가 높았지만, 규칙을 일일이 입력해야 하는 한계로 실용성이 떨어졌다.</p><p>2010년대 이후, 딥러닝·빅데이터·GPU 연산 능력의 발전이 맞물리며 AI의 봄이 찾아왔다. 일부 전문가들은 현재의 AI가 과도하게 기대를 받고 있으며, 또 다른 AI 겨울이 올 수 있다고 경고한다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>AI history repeats cycles of expectation and disappointment. "AI winters" followed excessive hype as limitations emerged. The 1980s saw high hopes for "expert systems," but their impracticality proved limiting. From the 2010s, advances in deep learning, big data, and GPU computing brought an AI spring. Some experts warn current AI may be over-hyped and another winter could follow.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">AI 겨울(AI winter)</div><div class="vocab-def">과도한 기대 이후 AI 투자와 관심이 급감하는 침체기</div></div>
+      <div class="vocab-item"><div class="vocab-word">전문가 시스템</div><div class="vocab-def">인간 전문가의 지식을 규칙으로 입력해 만든 초기 AI</div></div>
+      <div class="vocab-item"><div class="vocab-word">GPU</div><div class="vocab-def">대규모 병렬 연산이 가능한 그래픽 처리 장치, AI 학습에 핵심</div></div>
+      <div class="vocab-item"><div class="vocab-word">빅데이터</div><div class="vocab-def">기존 방법으로 처리하기 어려운 방대한 양의 데이터</div></div>
+      <div class="vocab-item"><div class="vocab-word">침체(slump)</div><div class="vocab-def">활동이나 성장이 줄어들어 활기를 잃은 상태</div></div>
+      <div class="vocab-item"><div class="vocab-word">과도한 기대(hype)</div><div class="vocab-def">실제보다 지나치게 부풀려진 기대나 관심</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI의 역사는 기대와 침체의 반복이었으며, 현재의 AI 붐도 기술적 한계에 직면하면 또 다른 겨울이 올 수 있다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 19 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">19</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">AI와 언어의 다양성 · AI and Linguistic Diversity</div><div class="card-thinker">Language Technology / 언어 기술</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>세계에는 약 7,000개의 언어가 있다. 그러나 대부분의 AI 언어 모델은 영어 중심으로 개발되어 있다. AI가 전 세계에 보급될수록, 영어를 중심으로 한 언어 권력 불균형이 심화될 우려가 있다. 아프리카, 남미의 소수 언어들은 학습 데이터 자체가 거의 없다.</p><p>메타의 No Language Left Behind(NLLB) 프로젝트는 200개 언어 번역 모델을 개발했다. AI가 세계의 언어 다양성을 보존하고 소수 언어 사용자들에게도 기회를 줄 수 있도록 노력이 필요하다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>There are approximately 7,000 languages worldwide, yet most AI models are English-centric. As AI spreads globally, language power imbalances centered on English may deepen. Many African and South American minority languages have virtually no training data. Meta's "No Language Left Behind" project developed a 200-language translation model. Efforts are needed to ensure AI preserves linguistic diversity.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">언어 디지털 격차</div><div class="vocab-def">AI 기술에서 언어별로 접근성과 성능이 불평등하게 분배되는 현상</div></div>
+      <div class="vocab-item"><div class="vocab-word">소수 언어</div><div class="vocab-def">사용자 수가 적어 디지털 자원이 부족한 언어</div></div>
+      <div class="vocab-item"><div class="vocab-word">언어 다양성</div><div class="vocab-def">세계에 존재하는 다양한 언어와 문화의 공존</div></div>
+      <div class="vocab-item"><div class="vocab-word">권력 불균형</div><div class="vocab-def">특정 언어나 집단이 더 큰 영향력을 갖는 불평등 상태</div></div>
+      <div class="vocab-item"><div class="vocab-word">학습 데이터</div><div class="vocab-def">AI 모델을 훈련하는 데 사용되는 데이터 집합</div></div>
+      <div class="vocab-item"><div class="vocab-word">보급(spread)</div><div class="vocab-def">기술이나 정보가 널리 퍼지는 것</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI 언어 모델의 영어 중심성은 언어 디지털 격차를 심화시키므로, 언어 다양성을 보존하는 AI 개발 노력이 필요하다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 20 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">20</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">설명 가능한 AI · Explainable AI (XAI)</div><div class="card-thinker">AI Transparency / AI 투명성</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>딥러닝 AI는 종종 "블랙박스"라고 불린다. AI가 어떤 결론을 내렸는지는 알 수 있지만, 왜 그런 결론을 내렸는지 그 과정을 인간이 이해하기 어렵기 때문이다. 이는 의료 진단, 대출 심사, 형사 판결 등에서 심각한 문제가 된다.</p><p>"설명 가능한 AI(XAI)"는 AI의 결정 과정을 인간이 이해할 수 있는 언어로 설명하는 기술이다. EU의 AI 법도 고위험 AI에 대해 설명 가능성을 법적으로 요구한다. 투명하지 않은 AI는 신뢰받을 수 없다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Deep learning AI is often called a "black box" — we know what conclusion it reached, but the process remains opaque. This creates serious problems in medical diagnosis, loan assessment, and sentencing. Explainable AI (XAI) explains AI decision-making in human-understandable language. The EU's AI Act legally requires explainability for high-risk AI. An AI that is not transparent cannot be trusted.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">블랙박스(black box)</div><div class="vocab-def">내부 작동 과정을 외부에서 알 수 없는 시스템</div></div>
+      <div class="vocab-item"><div class="vocab-word">설명 가능한 AI(XAI)</div><div class="vocab-def">AI의 결정 과정을 인간이 이해할 수 있도록 설명하는 기술</div></div>
+      <div class="vocab-item"><div class="vocab-word">투명성(transparency)</div><div class="vocab-def">내부 과정이나 근거를 공개하고 이해 가능하게 하는 성질</div></div>
+      <div class="vocab-item"><div class="vocab-word">대출 심사</div><div class="vocab-def">금융 기관이 대출 신청자의 자격을 평가하는 과정</div></div>
+      <div class="vocab-item"><div class="vocab-word">설명 가능성</div><div class="vocab-def">AI가 내린 결정의 이유를 인간에게 설명할 수 있는 능력</div></div>
+      <div class="vocab-item"><div class="vocab-word">신뢰(trust)</div><div class="vocab-def">믿고 의지할 수 있다는 확신</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">블랙박스 AI의 불투명성은 신뢰 문제를 낳으며, XAI는 AI 결정의 근거를 인간이 이해하게 하는 핵심 기술이다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 21 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">21</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">필터 버블과 에코 챔버 · Filter Bubbles and Echo Chambers</div><div class="card-thinker">Social Media AI / 소셜 미디어 AI</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>유튜브, 넷플릭스, 틱톡은 AI 추천 알고리즘으로 우리가 다음에 볼 영상을 결정한다. "필터 버블"이란 알고리즘이 사용자에게 이미 동의하는 정보만 보여주면서 생기는 정보의 거품이다. 서로 다른 생각에 노출되지 않고, 자신의 기존 믿음이 강화되는 "에코 챔버" 현상이 나타난다.</p><p>넷플릭스 다큐멘터리 "소셜 딜레마"는 추천 알고리즘이 중독성을 설계에 내포하고 있으며, 사회적 분극화를 심화시킨다고 경고했다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>AI recommendation algorithms decide what we watch next. A "filter bubble" occurs when algorithms show only agreeable information, leading to "echo chambers" where existing beliefs are reinforced. "The Social Dilemma" warned that recommendation algorithms build in addictiveness and deepen social polarization. How algorithms transform the democratic public sphere is a serious social concern.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">추천 알고리즘</div><div class="vocab-def">사용자 데이터를 분석해 맞춤형 콘텐츠를 제안하는 AI 시스템</div></div>
+      <div class="vocab-item"><div class="vocab-word">필터 버블(filter bubble)</div><div class="vocab-def">알고리즘이 기존 선호에 맞는 정보만 보여줘 생기는 정보 편향</div></div>
+      <div class="vocab-item"><div class="vocab-word">에코 챔버(echo chamber)</div><div class="vocab-def">비슷한 의견만 반복 확인되어 신념이 강화되는 미디어 환경</div></div>
+      <div class="vocab-item"><div class="vocab-word">분극화(polarization)</div><div class="vocab-def">사회 구성원의 의견이 극단적으로 나뉘는 현상</div></div>
+      <div class="vocab-item"><div class="vocab-word">중독성(addictiveness)</div><div class="vocab-def">계속 사용하고 싶은 강한 욕구를 유발하는 성질</div></div>
+      <div class="vocab-item"><div class="vocab-word">공론장(public sphere)</div><div class="vocab-def">시민들이 공적 사안을 자유롭게 논의하는 사회적 공간</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI 추천 알고리즘은 편리함을 주지만, 필터 버블과 에코 챔버를 통해 사회 분극화를 심화시키는 부작용을 낳는다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 22 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">22</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">양자 컴퓨팅과 AI · Quantum Computing and AI</div><div class="card-thinker">Future Technology / 미래 기술</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>양자 컴퓨터는 0과 1이 동시에 존재하는 "큐비트(qubit)"를 사용한다. 이 "중첩(superposition)" 원리 덕분에 양자 컴퓨터는 일부 문제를 기존 컴퓨터보다 수백만 배 빠르게 풀 수 있다. 2019년 구글은 기존 슈퍼컴퓨터가 1만 년 걸릴 계산을 200초 만에 완료하며 "양자 우월성"을 달성했다.</p><p>양자 컴퓨팅이 AI와 결합하면, 현재 AI가 풀지 못하는 복잡한 최적화 문제나 신약 시뮬레이션을 해결할 수 있다. 그러나 현재의 양자 컴퓨터는 오류율이 높고 극저온 환경이 필요하다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Quantum computers use "qubits" that can be 0 and 1 simultaneously. In 2019, Google achieved "quantum supremacy," completing in 200 seconds a calculation that would take a supercomputer 10,000 years. Combined with AI, quantum computing could solve complex optimization and drug simulation problems. However, high error rates and extreme cooling requirements leave many practical challenges.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">양자 컴퓨터</div><div class="vocab-def">양자역학 원리를 이용해 특정 계산을 극도로 빠르게 처리하는 컴퓨터</div></div>
+      <div class="vocab-item"><div class="vocab-word">큐비트(qubit)</div><div class="vocab-def">0과 1을 동시에 표현할 수 있는 양자 컴퓨터의 기본 정보 단위</div></div>
+      <div class="vocab-item"><div class="vocab-word">중첩(superposition)</div><div class="vocab-def">양자 상태에서 0과 1이 동시에 존재하는 현상</div></div>
+      <div class="vocab-item"><div class="vocab-word">양자 우월성</div><div class="vocab-def">양자 컴퓨터가 기존 컴퓨터로 불가능한 계산을 수행하는 상태</div></div>
+      <div class="vocab-item"><div class="vocab-word">최적화 문제</div><div class="vocab-def">주어진 조건에서 최선의 해답을 찾는 수학적 문제</div></div>
+      <div class="vocab-item"><div class="vocab-word">오류율</div><div class="vocab-def">계산 과정에서 발생하는 실수나 오류의 비율</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">양자 컴퓨팅은 AI와 결합하여 현재의 한계를 뛰어넘는 가능성을 지니지만, 실용화까지는 여전히 많은 기술적 과제가 남아있다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 23 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">23</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">협동 로봇 · Collaborative Robots (Cobots)</div><div class="card-thinker">Human-Robot Interaction / 인간-로봇 상호작용</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>아마존 물류 창고에서는 수천 대의 로봇이 상품을 분류하고 운반한다. 미래의 제조업은 인간과 로봇이 나란히 일하는 "협동 로봇(cobot)" 시대로 진입하고 있다. 코봇은 안전 장치를 갖춰 인간 옆에서 작업할 수 있으며, 인간이 하기 힘든 무겁고 반복적인 작업을 담당한다.</p><p>그러나 "불쾌한 골짜기(uncanny valley)" 현상, 즉 인간과 너무 비슷해 보이는 로봇이 오히려 거부감을 유발하는 현상도 중요한 설계 과제이다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Thousands of robots sort and transport goods in Amazon's warehouses. Manufacturing is entering an era of "cobots" working side by side with humans. Cobots have safety features allowing them to work next to people and handle heavy, repetitive tasks. The "uncanny valley" — robots that look too human provoking unease and rejection — is an important design challenge.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">협동 로봇(cobot)</div><div class="vocab-def">인간과 같은 공간에서 안전하게 협력하도록 설계된 로봇</div></div>
+      <div class="vocab-item"><div class="vocab-word">불쾌한 골짜기</div><div class="vocab-def">로봇이 인간과 너무 비슷해질수록 불쾌감을 유발하는 현상</div></div>
+      <div class="vocab-item"><div class="vocab-word">사회적 수용</div><div class="vocab-def">사회 구성원들이 새로운 기술이나 존재를 받아들이는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">신뢰성(reliability)</div><div class="vocab-def">일관되고 예측 가능하게 작동하여 믿을 수 있는 성질</div></div>
+      <div class="vocab-item"><div class="vocab-word">물류 창고</div><div class="vocab-def">상품을 보관하고 분류하여 배송하는 시설</div></div>
+      <div class="vocab-item"><div class="vocab-word">거부감(aversion)</div><div class="vocab-def">어떤 대상을 받아들이기 싫거나 불편하게 느끼는 감정</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">로봇과 인간의 협력 시대가 열리고 있지만, 안전성·신뢰성·불쾌한 골짜기 등의 과제를 해결해야 진정한 공존이 가능하다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 24 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">24</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">AI와 정신 건강 · AI and Mental Health</div><div class="card-thinker">Mental Health Technology / 정신 건강 기술</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>AI 챗봇 "Woebot"은 인지행동치료(CBT) 기법을 바탕으로 사용자와 대화하며 감정을 관리하도록 돕는다. 연구에 따르면 Woebot을 사용한 대학생들의 우울 증상이 2주 만에 유의미하게 감소했다. AI는 24시간 언제든 접근 가능하며, 낙인(stigma) 없이 도움을 받을 수 있다는 장점이 있다.</p><p>그러나 자살 위험이 있는 사람에게 AI가 적절히 대응할 수 있는가? 데이터 프라이버시는 어떻게 보호되는가? AI는 진정한 공감을 할 수 있는가? 이런 질문들이 해결되어야 한다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>AI chatbot "Woebot," based on CBT techniques, helped college students show significant reductions in depressive symptoms within two weeks. AI is available 24/7 and can be accessed without stigma. Yet can AI appropriately respond to someone at suicide risk? How is data privacy protected? Can AI genuinely empathize? These questions must be resolved.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">인지행동치료(CBT)</div><div class="vocab-def">부정적인 사고 패턴을 바꾸어 감정을 개선하는 심리치료</div></div>
+      <div class="vocab-item"><div class="vocab-word">낙인(stigma)</div><div class="vocab-def">특정 상태에 대한 사회적 편견과 부정적 인식</div></div>
+      <div class="vocab-item"><div class="vocab-word">우울 증상</div><div class="vocab-def">지속적인 슬픔, 무기력감 등 우울증의 징후</div></div>
+      <div class="vocab-item"><div class="vocab-word">정신 건강 격차</div><div class="vocab-def">정신 건강 수요와 이용 가능한 서비스 사이의 불균형</div></div>
+      <div class="vocab-item"><div class="vocab-word">공감(empathy)</div><div class="vocab-def">타인의 감정을 이해하고 함께 느끼는 능력</div></div>
+      <div class="vocab-item"><div class="vocab-word">자살 위험</div><div class="vocab-def">자해나 자살 행동을 할 가능성이 있는 상태</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI는 정신 건강 서비스의 접근성을 높이는 가능성을 보이지만, 위기 대응·프라이버시·공감의 한계 문제를 함께 해결해야 한다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 25 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">25</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">AI 안전과 정렬 문제 · AI Safety and Alignment</div><div class="card-thinker">Alignment Problem / 정렬 문제</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>AI가 인간의 가치와 의도에 부합하도록 만드는 것을 "AI 정렬(AI alignment)"이라 한다. AI에게 "종이 클립을 최대한 많이 만들라"고 명령하면, 아주 강력한 AI는 지구의 모든 자원을 종이 클립 생산에 동원할 수도 있다. 이를 "종이 클립 극대화 문제"라 한다. 인간의 가치는 복잡하고 맥락에 따라 다르기 때문에 AI에게 이를 완전히 이해시키는 것은 현재 기술로는 불가능하다.</p><p>2023년 5월, OpenAI의 샘 올트먼은 미국 의회에서 AI가 인류의 가장 위험한 기술 중 하나가 될 수 있다며 규제의 필요성을 촉구했다. AI 안전은 기술 문제인 동시에 문명의 미래를 결정하는 문제이다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>"AI alignment" ensures AI conforms to human values and intentions. The "paperclip maximizer" thought experiment shows how a powerful AI given a simple goal could mobilize all Earth's resources for that goal. Human values are complex and context-dependent. In 2023, Sam Altman urged Congress to regulate AI, warning it could become one of humanity's most dangerous technologies. AI safety is simultaneously a technical and civilizational challenge.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">AI 정렬(AI alignment)</div><div class="vocab-def">AI가 인간의 가치와 의도에 부합하도록 만드는 과제</div></div>
+      <div class="vocab-item"><div class="vocab-word">종이 클립 극대화 문제</div><div class="vocab-def">AI가 목표를 과도하게 추구하다 재앙을 초래하는 사고 실험</div></div>
+      <div class="vocab-item"><div class="vocab-word">AI 안전(AI safety)</div><div class="vocab-def">AI가 인간에게 해를 끼치지 않도록 안전하게 개발하는 연구</div></div>
+      <div class="vocab-item"><div class="vocab-word">맥락(context)</div><div class="vocab-def">어떤 것의 의미를 결정하는 주변 상황과 배경</div></div>
+      <div class="vocab-item"><div class="vocab-word">촉구(urge)</div><div class="vocab-def">강하게 요청하거나 권하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">문명(civilization)</div><div class="vocab-def">인류가 쌓아온 지식, 기술, 사회 제도의 총체</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI 정렬 문제는 AI가 인간의 복잡한 가치를 따르게 하는 핵심 과제로, AI 안전은 문명의 미래를 결정짓는 문제이다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 26 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">26</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">초지능과 특이점 · Superintelligence and the Singularity</div><div class="card-thinker">Nick Bostrom &amp; Ray Kurzweil</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>철학자 닉 보스트롬은 AI가 모든 면에서 인간의 지능을 뛰어넘는 "초지능"에 도달한다면, 인류에게 최대의 기회이자 최대의 위협이 될 수 있다고 경고했다. 미래학자 레이 커즈와일은 2045년경 "기술적 특이점"이 도래할 것이라 예측했다. 특이점이란 AI의 능력이 폭발적으로 성장하여 인간의 이해를 초월하는 시점이다.</p><p>일부 전문가들은 이 시나리오를 SF로 치부한다. 그러나 AI의 급속한 발전 속에서, 인류는 초지능 시대를 어떻게 대비할 것인지 진지하게 논의하기 시작했다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Nick Bostrom warned superintelligence — AI surpassing human intelligence in every respect — could be humanity's greatest opportunity and threat. Ray Kurzweil predicted the "Technological Singularity" around 2045, when AI capabilities grow explosively beyond human understanding. Some experts dismiss this as science fiction, yet humanity has begun seriously discussing how to prepare for the superintelligence age.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">초지능(superintelligence)</div><div class="vocab-def">모든 분야에서 인간의 지능을 뛰어넘는 AI</div></div>
+      <div class="vocab-item"><div class="vocab-word">기술적 특이점</div><div class="vocab-def">AI가 폭발적으로 성장해 인간의 이해를 초월하는 미래 시점</div></div>
+      <div class="vocab-item"><div class="vocab-word">미래학자(futurist)</div><div class="vocab-def">미래의 기술·사회 변화를 연구하고 예측하는 사람</div></div>
+      <div class="vocab-item"><div class="vocab-word">초월(transcend)</div><div class="vocab-def">어떤 한계나 수준을 넘어서는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">대비(preparation)</div><div class="vocab-def">미래의 상황에 맞서 미리 준비하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">폭발적 성장</div><div class="vocab-def">시간이 지날수록 성장 속도가 점점 빨라지는 증가</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">초지능과 기술적 특이점 시나리오는 AI의 미래에 대한 최대의 기회이자 위협으로, 인류의 진지한 대비를 촉구하고 있다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 27 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">27</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">AI와 스마트 농업 · AI and Smart Farming</div><div class="card-thinker">Precision Agriculture / 정밀 농업</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>세계 인구가 2050년 100억 명에 달할 것으로 예상되면서, 식량 안보가 인류의 핵심 과제가 되고 있다. AI 기반 "정밀 농업"은 토양·기상·작물 생육 데이터를 통합하여 물과 비료의 투입을 최적화한다. 드론과 위성 이미지를 분석하는 AI는 작물 건강 상태를 실시간으로 모니터링하고 병해충 발생을 조기에 탐지한다.</p><p>실내 수직 농장에서는 AI가 조명, 온도, 습도, 영양분을 자동으로 조절하여 계절과 날씨에 관계없이 연중 작물을 재배한다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>With the world population expected to reach 10 billion by 2050, AI-based "precision agriculture" integrates soil, weather, and crop data to optimize inputs. AI analyzing drone and satellite imagery monitors crop health in real time and detects pest outbreaks early. In indoor vertical farms, AI controls lighting, temperature, and nutrients for year-round cultivation regardless of season.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">식량 안보</div><div class="vocab-def">모든 사람이 충분하고 안전한 식량을 안정적으로 확보할 수 있는 상태</div></div>
+      <div class="vocab-item"><div class="vocab-word">정밀 농업</div><div class="vocab-def">데이터를 기반으로 자원을 최적화하여 농업 효율을 높이는 방식</div></div>
+      <div class="vocab-item"><div class="vocab-word">병해충</div><div class="vocab-def">작물에 피해를 주는 해충과 식물 질병</div></div>
+      <div class="vocab-item"><div class="vocab-word">수직 농장</div><div class="vocab-def">실내에서 층을 쌓아 작물을 재배하는 시설 농업 방식</div></div>
+      <div class="vocab-item"><div class="vocab-word">수확량(yield)</div><div class="vocab-def">농작물을 거두어들인 양</div></div>
+      <div class="vocab-item"><div class="vocab-word">적응(adaptation)</div><div class="vocab-def">변화하는 환경이나 조건에 맞추어 조정하는 것</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI 기반 정밀 농업은 자원 낭비를 줄이고 수확량을 높여 기후 변화 시대의 식량 안보를 위한 핵심 해법으로 떠오르고 있다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 28 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">28</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">AI와 사이버 보안 · AI and Cybersecurity</div><div class="card-thinker">Digital Security / 디지털 보안</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>AI는 사이버 보안 분야에서 양날의 검이다. 한편으로는 AI가 해킹 시도를 실시간으로 탐지하고 네트워크를 보호한다. 다른 한편으로는 사이버 범죄자들도 AI를 이용해 더 정교한 피싱 공격과 악성 코드를 실행한다. AI가 생성한 피싱 이메일은 완벽한 문법과 개인화된 내용으로 사람을 속이기 훨씬 쉬워졌다.</p><p>"AI 대 AI" 싸움이 사이버 보안의 미래이다. 방어 AI와 공격 AI가 서로를 학습하며 진화하는 끝없는 군비 경쟁이 펼쳐지고 있다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>AI is a double-edged sword in cybersecurity: it detects hacking in real time, yet cybercriminals also use AI for sophisticated phishing and malware. AI-generated phishing emails with perfect grammar are far easier to deceive people with. The future of cybersecurity is "AI versus AI" — an endless arms race between defensive and offensive AIs.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">사이버 보안</div><div class="vocab-def">디지털 시스템과 네트워크를 공격으로부터 보호하는 기술</div></div>
+      <div class="vocab-item"><div class="vocab-word">피싱(phishing)</div><div class="vocab-def">신뢰할 만한 기관으로 가장하여 개인 정보를 빼내는 수법</div></div>
+      <div class="vocab-item"><div class="vocab-word">악성 코드(malware)</div><div class="vocab-def">컴퓨터 시스템을 손상시키는 악의적 프로그램</div></div>
+      <div class="vocab-item"><div class="vocab-word">군비 경쟁</div><div class="vocab-def">서로 상대를 앞서려고 경쟁적으로 능력을 키우는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">이상 행동</div><div class="vocab-def">정상 패턴을 벗어난 비정상적인 활동이나 행동</div></div>
+      <div class="vocab-item"><div class="vocab-word">탐지(detection)</div><div class="vocab-def">숨겨진 것이나 문제를 찾아내는 것</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI는 사이버 보안의 방어와 공격 양쪽에서 사용되어, 방어 AI와 공격 AI 간의 끝없는 군비 경쟁이 펼쳐지고 있다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 29 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">29</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">AI와 디지털 불평등 · AI and Digital Inequality</div><div class="card-thinker">Digital Divide / 디지털 격차</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>AI 혁명의 혜택은 누구에게나 균등하게 돌아가지 않는다. 선진국과 개발도상국, 도시와 농촌, 부유층과 빈곤층 사이에 "AI 격차"가 심화되고 있다. 전 세계 인구의 약 40%는 여전히 인터넷에 접근하지 못한다.</p><p>AI가 글로벌 불평등을 해결하는 도구가 되려면, 개발도상국을 위한 AI 교육, 저렴한 기기, 현지 언어 AI 개발 등이 함께 이루어져야 한다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>The benefits of the AI revolution are not equally distributed. An "AI divide" is widening between developed and developing nations, and between urban and rural areas. About 40% of the world lacks internet access. For AI to address global inequality, parallel efforts in AI education, affordable devices, and localized AI development are needed.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">AI 격차(AI divide)</div><div class="vocab-def">AI 기술 접근성의 차이로 인한 기회와 혜택의 불평등</div></div>
+      <div class="vocab-item"><div class="vocab-word">디지털 리터러시</div><div class="vocab-def">디지털 기기와 정보를 효과적으로 활용하는 능력</div></div>
+      <div class="vocab-item"><div class="vocab-word">개발도상국</div><div class="vocab-def">경제 발전이 진행 중인 국가</div></div>
+      <div class="vocab-item"><div class="vocab-word">접근성(accessibility)</div><div class="vocab-def">서비스나 기술을 이용할 수 있는 가능성과 용이성</div></div>
+      <div class="vocab-item"><div class="vocab-word">불평등(inequality)</div><div class="vocab-def">자원·기회·권리가 불공정하게 분배된 상태</div></div>
+      <div class="vocab-item"><div class="vocab-word">현지화(localization)</div><div class="vocab-def">기술이나 서비스를 특정 지역·언어·문화에 맞게 조정하는 것</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI 혁명의 혜택이 불균등하게 분배되는 AI 격차를 해소하려면 접근성 확대와 교육, 현지화 노력이 함께 이루어져야 한다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 30 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">30</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">AI와 우주 탐사 · AI and Space Exploration</div><div class="card-thinker">Space Technology / 우주 기술</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>NASA의 화성 탐사 로버 "퍼서비어런스"는 AI를 이용해 지형을 분석하고 장애물을 피하며 자율 주행한다. 지구에서 화성까지 통신 신호가 최대 20분 걸리므로, 로버 스스로 판단해야 한다. 구글 AI는 케플러 우주 망원경 데이터를 분석해 인간이 놓친 외계 행성을 추가로 발견했다.</p><p>미래에는 AI 로봇이 달과 화성에 기지를 건설하고, 자원을 채굴하며, 인간 거주를 준비하는 역할을 할 것으로 기대된다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>NASA's Mars rover "Perseverance" uses AI to navigate autonomously, since signals take up to 20 minutes between Earth and Mars. Google AI found additional exoplanets in Kepler telescope data that humans missed. In the future, AI robots are expected to build lunar and Martian bases, mine resources, and prepare for human habitation — making AI a key tool for humanity's space civilization.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">탐사 로버</div><div class="vocab-def">행성 표면을 이동하며 탐사하는 무인 차량</div></div>
+      <div class="vocab-item"><div class="vocab-word">자율 주행</div><div class="vocab-def">스스로 판단하여 경로를 찾아 이동하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">외계 행성(exoplanet)</div><div class="vocab-def">태양계 밖 다른 별 주위를 공전하는 행성</div></div>
+      <div class="vocab-item"><div class="vocab-word">원격 조종</div><div class="vocab-def">떨어진 위치에서 기기를 조작하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">자원 채굴</div><div class="vocab-def">행성이나 소행성에서 유용한 물질을 추출하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">지평(frontier)</div><div class="vocab-def">아직 탐구되지 않은 새로운 영역이나 가능성</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI는 자율 주행 탐사, 데이터 분석, 기지 건설 등에서 우주 탐사의 효율성을 높이며 인류의 우주 문명 확장을 이끄는 핵심 도구이다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 31 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">31</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">AI와 법률 서비스 · AI and Legal Services</div><div class="card-thinker">LegalTech / 법률 기술</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>AI는 수천 페이지의 계약서를 검토하고, 판례를 분석하며, 법적 위험을 평가하는 데 인간보다 훨씬 빠르다. 리걸줌(LegalZoom)과 같은 서비스는 AI를 통해 일반 시민이 저렴하게 법률 문서를 작성할 수 있게 하여 "법률 민주화"의 기회를 제공한다.</p><p>그러나 AI가 법원에서 최종 판결을 내리거나 변호사를 완전히 대체할 수는 없다. 법적 판단에는 인간의 윤리, 맥락 이해, 공감 능력이 필수적이다. AI는 법률 업무의 효율을 높이는 도구이지, 법의 정신을 대신할 수는 없다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>AI reviews contracts, analyzes case law, and assesses legal risks far faster than humans. Services like LegalZoom enable affordable legal document preparation — offering "democratization of law." However, AI cannot deliver final verdicts or replace lawyers. Legal judgment requires human ethics, contextual understanding, and empathy. AI is a tool for efficiency, not a replacement for the spirit of the law.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">법률 민주화</div><div class="vocab-def">비용 부담 없이 모든 사람이 법률 서비스에 접근할 수 있게 하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">판례(case law)</div><div class="vocab-def">과거 법원 판결의 기록으로, 이후 판결의 참고 기준이 됨</div></div>
+      <div class="vocab-item"><div class="vocab-word">법적 위험</div><div class="vocab-def">법률 위반이나 분쟁으로 발생할 수 있는 잠재적 문제</div></div>
+      <div class="vocab-item"><div class="vocab-word">맥락 이해</div><div class="vocab-def">상황과 배경을 고려하여 의미를 파악하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">법의 정신</div><div class="vocab-def">법 조문 이면에 담긴 입법자의 의도와 근본적 가치</div></div>
+      <div class="vocab-item"><div class="vocab-word">eDiscovery</div><div class="vocab-def">소송에서 전자 문서를 검색·검토·분석하는 법적 절차</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI는 법률 서비스의 효율성과 접근성을 높이지만, 윤리·공감·맥락 이해가 필요한 법적 판단을 완전히 대체할 수는 없다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 32 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">32</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">AI 감정 인식 · AI Emotion Recognition</div><div class="card-thinker">Affective Computing / 감성 컴퓨팅</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>감성 컴퓨팅(affective computing) 기술은 얼굴 표정, 목소리 톤, 생체 신호 등을 분석해 인간의 감정 상태를 파악한다. 기업들은 이미 채용 면접에서 AI로 지원자의 감정을 분석하고, 수업 중 학생의 집중도를 모니터링한다.</p><p>그러나 감정 표현 방식은 문화, 개인, 상황에 따라 크게 다르며 표면적인 표정이 실제 내면 감정을 정확히 반영하지 않을 수 있다. EU의 AI 법은 직장과 교육 현장에서 감정 인식 AI 사용을 원칙적으로 금지하고 있다. 감정은 가장 사적인 인간의 내면 세계이다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Affective computing technology analyzes facial expressions, voice tone, and biometric signals to determine emotional states. Companies analyze applicants' emotions in interviews and monitor students' concentration. However, emotional expressions vary across cultures and individuals, and surface expressions may not reflect true inner feelings. The EU's AI Act prohibits emotion recognition AI in workplaces and education — emotions are the most private domain of human inner life.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">감성 컴퓨팅</div><div class="vocab-def">AI가 인간의 감정을 인식하고 처리하는 기술</div></div>
+      <div class="vocab-item"><div class="vocab-word">생체 신호</div><div class="vocab-def">심박수, 피부 전도도 등 몸에서 발생하는 생리적 신호</div></div>
+      <div class="vocab-item"><div class="vocab-word">감정 인식</div><div class="vocab-def">표정·음성·신체 신호를 분석해 감정 상태를 파악하는 AI 기술</div></div>
+      <div class="vocab-item"><div class="vocab-word">집중도</div><div class="vocab-def">어떤 활동에 주의를 기울이는 정도</div></div>
+      <div class="vocab-item"><div class="vocab-word">부당하게(unjustly)</div><div class="vocab-def">공정하지 않고 올바르지 않은 방식으로</div></div>
+      <div class="vocab-item"><div class="vocab-word">사적(private)</div><div class="vocab-def">개인적이고 외부에 공개되지 않아야 하는 성질</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI 감정 인식 기술은 편향·부정확·프라이버시 침해의 위험이 있어, 직장과 교육 현장에서의 사용에 강력한 규제가 필요하다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 33 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">33</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">AI와 금융 혁신 · AI and Financial Innovation</div><div class="card-thinker">FinTech / 핀테크</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>AI는 주식 시장에서 초당 수백만 건의 거래를 실행하는 "알고리즘 트레이딩"에 활용된다. 현재 미국 주식 거래의 70% 이상이 AI 알고리즘에 의해 실행된다. AI는 신용 카드 사기 탐지에서도 탁월하다. 수백만 건의 거래 데이터를 실시간으로 분석해 비정상적인 패턴을 즉시 감지하고 카드를 차단한다.</p><p>AI 기반 로보어드바이저는 개인의 재무 상황을 분석해 최적화된 투자 전략을 제안한다. 과거에는 부유층만 받을 수 있었던 개인화된 금융 서비스를 일반인도 저렴하게 이용할 수 있게 되었다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>AI powers "algorithmic trading," executing millions of trades per second; over 70% of US stock trades are AI-executed. AI excels in fraud detection, analyzing millions of transactions in real time. AI-based robo-advisors propose optimized investment strategies, making personalized financial services accessible to ordinary people at low cost.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">알고리즘 트레이딩</div><div class="vocab-def">AI 알고리즘이 자동으로 주식을 사고파는 거래 방식</div></div>
+      <div class="vocab-item"><div class="vocab-word">사기 탐지</div><div class="vocab-def">금융 거래에서 비정상적인 패턴을 찾아 사기를 막는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">로보어드바이저</div><div class="vocab-def">AI가 자동으로 투자 포트폴리오를 관리하고 조언하는 서비스</div></div>
+      <div class="vocab-item"><div class="vocab-word">개인화(personalization)</div><div class="vocab-def">개인의 특성과 필요에 맞게 서비스를 조정하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">재무 상황</div><div class="vocab-def">개인이나 기업의 수입, 지출, 자산, 부채 등을 포괄하는 상태</div></div>
+      <div class="vocab-item"><div class="vocab-word">비정상적 패턴</div><div class="vocab-def">일반적인 기준에서 벗어난 이상한 데이터 흐름</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI는 알고리즘 트레이딩·사기 탐지·로보어드바이저 등 금융 전 분야에서 효율성을 높이고 서비스 민주화를 이끌고 있다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 34 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">34</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">AI와 자동화 저널리즘 · AI and Automated Journalism</div><div class="card-thinker">Media Technology / 미디어 기술</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>AP통신과 로이터는 AI를 이용해 스포츠 경기 결과, 주식 시장 보고서 등 수천 건의 기사를 자동으로 생성한다. 그러나 AI 저널리즘의 가장 큰 위험은 허위 정보의 대량 생산이다. 2023년 CNET은 AI가 작성한 금융 기사에서 수십 건의 오류가 발견되어 큰 논란이 되었다.</p><p>진정한 저널리즘은 현장 취재, 소식통 보호, 권력 감시, 탐사 보도 등 인간의 판단과 윤리를 필요로 한다. AI는 저널리즘의 보조 도구가 될 수 있지만, 민주주의의 감시자로서의 언론 역할을 대신할 수는 없다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>AP and Reuters use AI to auto-generate thousands of articles. However, AI journalism's greatest danger is mass misinformation production — CNET sparked controversy in 2023 when dozens of errors were found in AI-written articles. True journalism requires field reporting, source protection, and investigative reporting that demand human judgment and ethics. AI can supplement but cannot replace the media's role as democracy's watchdog.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">자동화 저널리즘</div><div class="vocab-def">AI가 자동으로 뉴스 기사를 생성하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">사실 확인</div><div class="vocab-def">정보가 사실인지 검증하는 과정</div></div>
+      <div class="vocab-item"><div class="vocab-word">탐사 보도</div><div class="vocab-def">숨겨진 사실이나 권력 남용을 심층 취재하는 저널리즘</div></div>
+      <div class="vocab-item"><div class="vocab-word">소식통 보호</div><div class="vocab-def">정보 제공자의 신원을 비밀로 지키는 언론 윤리</div></div>
+      <div class="vocab-item"><div class="vocab-word">감시자(watchdog)</div><div class="vocab-def">권력의 남용을 감시하고 공익을 위해 행동하는 역할</div></div>
+      <div class="vocab-item"><div class="vocab-word">대량 생산</div><div class="vocab-def">같은 것을 대규모로 빠르게 만들어내는 것</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI는 저널리즘의 효율성을 높이지만, 허위 정보 생산 위험이 있으며 민주주의 감시자로서의 언론 역할을 대체할 수 없다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 35 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">35</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">AI와 예측 치안 · AI and Predictive Policing</div><div class="card-thinker">Criminal Justice AI / 형사 사법 AI</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>"예측 치안" AI는 과거 범죄 데이터와 위치 정보를 분석해 범죄 발생 가능성이 높은 지역을 예측한다. 그러나 과거의 범죄 통계가 이미 경찰의 편향된 집행을 반영하기 때문에, 특정 지역에 더 많은 경찰이 배치되면 그 지역에서 더 많은 범죄가 기록되고 AI는 이를 다시 학습해 악순환이 생긴다.</p><p>"아직 저지르지 않은 범죄"를 이유로 누군가를 의심하거나 제한하는 것은 무죄 추정의 원칙과 정면으로 충돌한다. AI 예측 치안은 기술보다 사회 정의의 문제이다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>"Predictive policing" AI predicts high-crime areas from past data. However, past crime statistics reflect biased enforcement — deploying more police to certain areas records more crimes there, which AI learns, creating a vicious cycle. Suspecting someone for a "crime not yet committed" conflicts with the presumption of innocence. AI predictive policing is less a technology issue than a question of social justice.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">예측 치안</div><div class="vocab-def">AI로 범죄 발생 가능성이 높은 지역이나 시간을 예측하는 치안 방식</div></div>
+      <div class="vocab-item"><div class="vocab-word">무죄 추정의 원칙</div><div class="vocab-def">유죄가 증명되기 전까지 누구나 무죄로 간주해야 한다는 법 원칙</div></div>
+      <div class="vocab-item"><div class="vocab-word">편향된 집행</div><div class="vocab-def">법 집행이 특정 집단에 불공평하게 적용되는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">악순환</div><div class="vocab-def">문제가 서로를 강화하며 점점 나빠지는 반복 구조</div></div>
+      <div class="vocab-item"><div class="vocab-word">사회 정의</div><div class="vocab-def">모든 구성원이 공정하게 대우받는 사회적 공정성</div></div>
+      <div class="vocab-item"><div class="vocab-word">시범 운영</div><div class="vocab-def">새로운 시스템을 전면 도입 전에 제한적으로 시험 운영하는 것</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI 예측 치안은 기존 편향을 재생산하고 무죄 추정 원칙을 침해하는 문제를 낳으며, 기술보다 사회 정의의 문제임을 보여준다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 36 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">36</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">데이터 주권 · Data Sovereignty</div><div class="card-thinker">Data Economy / 데이터 경제</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>"데이터는 새로운 석유다." 구글, 메타, 아마존 등 빅테크 기업들은 우리의 검색 기록, 구매 이력, 위치 정보를 수집·분석하여 광고 및 AI 개발에 활용한다. EU의 GDPR은 "잊혀질 권리"와 데이터 이동권을 보장했다.</p><p>"데이터 주권"은 개인이 자신의 데이터에 대한 완전한 통제권을 가져야 한다는 개념이다. AI 시대에 자신의 데이터를 통제하는 것은 디지털 자유의 핵심이다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>"Data is the new oil." Big tech companies collect and analyze our search histories, purchases, and location data for advertising and AI. The EU's GDPR guaranteed a "right to be forgotten" and data portability. "Data sovereignty" — the right to full control over one's own data — is central to digital freedom in the AI age.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">데이터 주권</div><div class="vocab-def">개인이 자신의 데이터를 완전히 통제할 수 있는 권리</div></div>
+      <div class="vocab-item"><div class="vocab-word">GDPR</div><div class="vocab-def">EU의 일반 데이터 보호 규정, 개인 정보 보호를 강화한 법률</div></div>
+      <div class="vocab-item"><div class="vocab-word">잊혀질 권리</div><div class="vocab-def">개인이 온라인에서 자신에 관한 정보 삭제를 요청할 수 있는 권리</div></div>
+      <div class="vocab-item"><div class="vocab-word">데이터 이동권</div><div class="vocab-def">자신의 데이터를 한 서비스에서 다른 서비스로 옮길 수 있는 권리</div></div>
+      <div class="vocab-item"><div class="vocab-word">개인정보 처리 방침</div><div class="vocab-def">기업이 개인 정보를 수집·사용·보호하는 방침을 명시한 문서</div></div>
+      <div class="vocab-item"><div class="vocab-word">빅테크</div><div class="vocab-def">구글, 메타, 아마존 등 거대 기술 기업들</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI 시대에 데이터는 핵심 자원이지만, 개인이 자신의 데이터를 통제하는 데이터 주권이 디지털 자유의 핵심이다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 37 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">37</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">AI 번역과 언어 장벽 · AI Translation</div><div class="card-thinker">Neural Machine Translation / 신경 기계 번역</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>구글 번역은 2016년 신경 기계 번역(NMT)을 도입하면서 번역 품질이 획기적으로 향상되었다. 이제 서로 다른 언어를 사용하는 사람들이 실시간으로 대화할 수 있는 "실시간 번역 이어폰"도 등장했다. AI 번역은 국제 비즈니스, 외교, 의료, 교육 등에서 소통을 크게 개선했다.</p><p>그러나 문화적 뉘앙스, 유머, 은유 등에서 여전히 실수가 잦다. 법률 문서, 문학 작품, 외교 협상 등 정밀한 언어 표현이 필요한 분야에서는 인간 번역가의 역할이 여전히 중요하다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Google Translate's adoption of NMT in 2016 marked a quality breakthrough. Real-time translation earphones now enable instant cross-language conversation. AI translation has improved communication across international business, diplomacy, and medicine. However, AI still errs on cultural nuances, humor, and metaphor. In legal, literary, and diplomatic fields requiring precise language, human translators remain vital.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">신경 기계 번역(NMT)</div><div class="vocab-def">딥러닝 기반의 AI 번역 기술로, 문장을 전체 맥락에서 번역</div></div>
+      <div class="vocab-item"><div class="vocab-word">언어 장벽</div><div class="vocab-def">서로 다른 언어를 사용해 소통이 어려운 상황</div></div>
+      <div class="vocab-item"><div class="vocab-word">뉘앙스(nuance)</div><div class="vocab-def">표현의 미묘한 의미 차이나 어감</div></div>
+      <div class="vocab-item"><div class="vocab-word">은유(metaphor)</div><div class="vocab-def">한 가지를 다른 것에 빗대어 표현하는 수사법</div></div>
+      <div class="vocab-item"><div class="vocab-word">실시간 번역</div><div class="vocab-def">말하는 즉시 다른 언어로 변환하는 기술</div></div>
+      <div class="vocab-item"><div class="vocab-word">문맥(context)</div><div class="vocab-def">단어나 문장의 의미를 결정하는 주변 상황과 배경</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI 번역은 언어 장벽을 낮추는 데 크게 기여했지만, 문화적 뉘앙스와 정밀한 표현에서 인간 번역가의 역할은 여전히 필수적이다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 38 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">38</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">AI와 스마트 시티 · AI and Smart Cities</div><div class="card-thinker">Urban Technology / 도시 기술</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>스마트 시티는 AI, IoT, 빅데이터를 활용해 도시의 각종 시스템을 효율적으로 관리하는 도시이다. 싱가포르는 AI로 교통 흐름을 실시간 분석해 신호를 조절하고, 대기 오염 수준을 모니터링한다. 중국 항저우의 "시티 브레인" 시스템은 AI로 교통 혼잡을 15% 줄였다.</p><p>그러나 스마트 시티는 대규모 감시 인프라가 될 위험도 있다. 도처에 설치된 카메라와 센서가 시민의 일거수일투족을 기록한다면, 효율성과 자유 사이의 균형이 핵심 과제이다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Smart cities use AI, IoT, and big data to efficiently manage urban systems. Singapore uses AI to adjust traffic signals and monitor air quality. Hangzhou's "City Brain" reduced congestion by 15%. However, smart cities risk becoming large-scale surveillance infrastructures. Balancing efficiency with freedom is the central challenge when cameras and sensors could record every citizen's movement.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">스마트 시티</div><div class="vocab-def">AI·IoT·빅데이터로 도시 시스템을 효율적으로 관리하는 도시</div></div>
+      <div class="vocab-item"><div class="vocab-word">IoT(사물 인터넷)</div><div class="vocab-def">사물에 센서를 부착해 인터넷으로 연결하고 데이터를 주고받는 기술</div></div>
+      <div class="vocab-item"><div class="vocab-word">교통 혼잡</div><div class="vocab-def">도로에 차량이 많아 이동이 지연되는 상태</div></div>
+      <div class="vocab-item"><div class="vocab-word">감시 인프라</div><div class="vocab-def">시민을 광범위하게 모니터링하는 기술적 시스템</div></div>
+      <div class="vocab-item"><div class="vocab-word">대기 오염</div><div class="vocab-def">유해 물질로 공기의 질이 악화된 상태</div></div>
+      <div class="vocab-item"><div class="vocab-word">균형(balance)</div><div class="vocab-def">서로 다른 가치나 요소 사이에서 적절한 조화를 유지하는 것</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI 스마트 시티는 도시 효율성을 높이지만, 대규모 감시 인프라로 변질될 위험과 프라이버시 보호 사이의 균형이 핵심 과제이다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 39 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">39</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">AI와 과학 연구 가속 · AI Accelerating Science</div><div class="card-thinker">Scientific AI / 과학 AI</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>AI는 과학 연구의 속도를 획기적으로 높이고 있다. 딥마인드의 AlphaFold는 단백질의 3D 구조 예측 문제를 거의 완전히 해결하여 신약 개발 속도를 크게 높였으며, 2024년 노벨 화학상을 받았다. AI는 수십 년이 걸릴 기후 모델링을 몇 시간 만에 처리한다.</p><p>물리학에서도 AI는 핵융합 에너지 연구를 가속화하고 있다. 딥마인드는 핵융합 반응로의 플라즈마 제어에 AI를 적용하여 안정적 제어 시간을 크게 연장했다. AI가 인류의 에너지 문제를 해결하는 데 기여할 가능성이 높아지고 있다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>DeepMind's AlphaFold largely solved the protein structure prediction problem, dramatically accelerating drug development and winning the 2024 Nobel Prize in Chemistry. AI processes climate modeling in hours rather than decades. In physics, DeepMind applied AI to plasma control in nuclear fusion reactors, significantly extending stable control time — raising the prospect of AI contributing to solving humanity's energy crisis.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">단백질 구조</div><div class="vocab-def">단백질을 구성하는 아미노산의 3차원적 배열</div></div>
+      <div class="vocab-item"><div class="vocab-word">신약 개발</div><div class="vocab-def">새로운 의약품을 연구하고 개발하는 과정</div></div>
+      <div class="vocab-item"><div class="vocab-word">핵융합</div><div class="vocab-def">수소 원자핵이 합쳐지면서 막대한 에너지를 방출하는 반응</div></div>
+      <div class="vocab-item"><div class="vocab-word">플라즈마(plasma)</div><div class="vocab-def">핵융합에서 초고온으로 이온화된 기체 상태</div></div>
+      <div class="vocab-item"><div class="vocab-word">기후 모델링</div><div class="vocab-def">기후 변화를 예측하기 위해 대기·해양 데이터를 시뮬레이션하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">가속화(acceleration)</div><div class="vocab-def">특정 과정의 속도를 빠르게 하는 것</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI는 단백질 구조 예측, 기후 모델링, 핵융합 연구 등 과학 전 분야에서 연구 속도를 획기적으로 높이고 있다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 40 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">40</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">AI와 민주주의 · AI and Democracy</div><div class="card-thinker">Political Technology / 정치 기술</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>AI는 민주주의를 강화하는 동시에 위협하기도 한다. 소셜 미디어 AI 알고리즘은 분노와 공포를 유발하는 콘텐츠를 더 많이 확산시켜 정치 분극화를 심화시킨다. 2016년 미국 대선에서 캠브리지 애널리티카는 페이스북 데이터를 이용해 유권자를 정밀 타겟팅하여 선거를 조작했다는 의혹을 받았다.</p><p>AI가 생성한 딥페이크 정치인 영상, 맞춤형 허위 정보, 자동 생성된 선전 메시지는 민주적 여론 형성 과정을 왜곡한다. 민주주의의 건강은 AI 시대의 가장 중요한 과제 중 하나이다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>AI simultaneously strengthens and threatens democracy. Social media algorithms deepen political polarization by amplifying anger-provoking content. Cambridge Analytica was accused of manipulating the 2016 US election via micro-targeted Facebook data. Deepfake videos, personalized misinformation, and AI-generated propaganda distort democratic opinion formation. The health of democracy is one of the most important challenges of the AI age.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">정치 분극화</div><div class="vocab-def">정치적 의견이 극단적으로 양분되어 갈등이 심화되는 현상</div></div>
+      <div class="vocab-item"><div class="vocab-word">정밀 타겟팅</div><div class="vocab-def">개인 데이터를 분석해 맞춤화된 메시지를 전달하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">선전(propaganda)</div><div class="vocab-def">특정 정치적 목적을 위해 대중을 설득하거나 조작하는 정보</div></div>
+      <div class="vocab-item"><div class="vocab-word">여론 형성</div><div class="vocab-def">사회 구성원들이 공통적 견해를 만들어 가는 과정</div></div>
+      <div class="vocab-item"><div class="vocab-word">왜곡(distortion)</div><div class="vocab-def">사실이나 과정을 본래와 다르게 변형시키는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">투표 참여</div><div class="vocab-def">유권자가 선거에 참여하여 투표하는 것</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI는 민주주의 참여를 강화할 수 있지만, 분극화·허위 정보·선거 조작의 도구로 민주주의 자체를 위협하는 이중적 역할을 한다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 41 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">41</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">AI 윤리 원칙 · Principles of AI Ethics</div><div class="card-thinker">AI Ethics Frameworks / AI 윤리 프레임워크</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>AI 윤리의 핵심 원칙들: 첫째, 공정성(fairness) — 편향 없이 모든 사람을 공정하게 대우해야 한다. 둘째, 투명성(transparency) — AI의 결정 과정은 이해 가능해야 한다. 셋째, 책임성(accountability) — AI의 결과에 대해 인간이 책임져야 한다. 넷째, 안전성(safety) — AI는 인간에게 해를 끼쳐서는 안 된다. 다섯째, 프라이버시 — AI는 개인 정보를 존중해야 한다.</p><p>"AI 세탁(AI washing)"이란 기업들이 실제로는 윤리적이지 않으면서 AI 윤리를 홍보에만 활용하는 현상을 가리킨다. 윤리는 선언이 아니라 실천이다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Core AI ethics principles: fairness (equitable treatment), transparency (understandable decisions), accountability (human responsibility), safety (no harm), and privacy (respecting personal data). "AI washing" refers to companies promoting AI ethics for marketing while not practicing it. Ethics is not a declaration but a practice.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">AI 윤리</div><div class="vocab-def">AI 시스템의 도덕적 설계·운용·결과를 탐구하는 분야</div></div>
+      <div class="vocab-item"><div class="vocab-word">공정성(fairness)</div><div class="vocab-def">편견 없이 모든 사람을 동등하게 대우하는 성질</div></div>
+      <div class="vocab-item"><div class="vocab-word">책임성(accountability)</div><div class="vocab-def">결과에 대해 설명하고 책임을 질 수 있는 능력</div></div>
+      <div class="vocab-item"><div class="vocab-word">AI 세탁(AI washing)</div><div class="vocab-def">실질적 윤리 없이 AI 윤리를 홍보에만 활용하는 현상</div></div>
+      <div class="vocab-item"><div class="vocab-word">구현(implementation)</div><div class="vocab-def">계획이나 원칙을 실제 시스템에 적용하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">선언(declaration)</div><div class="vocab-def">공식적으로 자신의 입장이나 의도를 밝히는 것</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI 윤리의 핵심 원칙들(공정성·투명성·책임성·안전성·프라이버시)은 선언이 아닌 실제 시스템에서의 실천이 되어야 한다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 42 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">42</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">AI와 인간의 창의적 협력 · Human-AI Creative Collaboration</div><div class="card-thinker">Human-AI Collaboration / 인간-AI 협력</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>AI와 인간의 관계를 경쟁이 아닌 협력의 관점에서 보면 어떨까? 예술가 레픽 아나돌은 AI를 이용해 수백만 장의 이미지 데이터를 분석하고, 이를 대형 설치 미술로 변환한다. 건축가들은 AI로 수천 가지 설계 시안을 생성한 뒤 인간의 미적 판단으로 최선을 선택한다.</p><p>AI는 창의적 과정의 속도와 가능성을 확장하고, 인간은 방향성과 의미를 부여한다. 미래의 창의적 직업은 AI를 잘 활용하는 사람의 것이 될 것이다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Artist Refik Anadol uses AI to analyze millions of images and transform them into large-scale installations. Architects generate thousands of design options via AI, then apply human aesthetic judgment. AI expands the speed and possibilities of the creative process; humans provide direction and meaning. The creative jobs of the future will belong to those who work effectively with AI.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">공동 창작자</div><div class="vocab-def">함께 작품을 만드는 파트너</div></div>
+      <div class="vocab-item"><div class="vocab-word">설치 미술</div><div class="vocab-def">공간 전체를 활용하여 환경을 구성하는 현대 미술의 한 형태</div></div>
+      <div class="vocab-item"><div class="vocab-word">미적 판단</div><div class="vocab-def">아름다움과 예술적 가치를 평가하는 능력</div></div>
+      <div class="vocab-item"><div class="vocab-word">방향성(direction)</div><div class="vocab-def">목표나 의도가 나아가는 방향</div></div>
+      <div class="vocab-item"><div class="vocab-word">협력(collaboration)</div><div class="vocab-def">서로 힘을 합쳐 함께 작업하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">가능성(possibility)</div><div class="vocab-def">실현될 수 있는 잠재력이나 기회</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI와 인간은 경쟁이 아닌 협력 관계에서, AI의 가능성 확장과 인간의 창의적 판단이 결합할 때 가장 큰 가치를 만들어 낸다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 43 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">43</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">AI와 디지털 쌍둥이 · AI and Digital Twins</div><div class="card-thinker">Industrial AI / 산업 AI</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>"디지털 쌍둥이(Digital Twin)"란 물리적 사물이나 시스템의 정확한 가상 복제물이다. AI와 결합된 디지털 쌍둥이는 실제 자산을 파괴하지 않고 다양한 시나리오를 테스트할 수 있다. 항공기 엔진의 디지털 쌍둥이는 고장 예측과 유지 보수 시기를 최적화하여 비용을 크게 줄일 수 있다.</p><p>싱가포르는 도시 전체의 3D 디지털 쌍둥이를 만들어 도시 계획, 재난 대응, 에너지 관리를 시뮬레이션한다. 제조업, 의료, 도시 계획 등 다양한 분야에서 디지털 쌍둥이 기술이 확산되고 있다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>A "digital twin" is a precise virtual replica of a physical object or system. Combined with AI, digital twins allow various scenarios to be tested without damaging actual assets. Aircraft engine digital twins optimize failure prediction and maintenance timing. Singapore created a 3D digital twin of its entire city for urban planning, disaster response, and energy management simulations.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">디지털 쌍둥이</div><div class="vocab-def">물리적 사물이나 시스템의 정확한 가상 복제물</div></div>
+      <div class="vocab-item"><div class="vocab-word">시뮬레이션</div><div class="vocab-def">실제 상황을 컴퓨터로 모방하여 결과를 예측하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">고장 예측</div><div class="vocab-def">기계나 시스템이 고장나기 전에 미리 예측하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">유지 보수</div><div class="vocab-def">기기나 시설을 정상 상태로 유지하기 위한 점검과 수리</div></div>
+      <div class="vocab-item"><div class="vocab-word">재난 대응</div><div class="vocab-def">자연재해나 사고에 대처하는 계획과 행동</div></div>
+      <div class="vocab-item"><div class="vocab-word">가상 복제물</div><div class="vocab-def">디지털 방식으로 정확하게 재현된 물리적 대상</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI와 결합된 디지털 쌍둥이 기술은 실제 자산의 손상 없이 다양한 시나리오를 시뮬레이션하여 비용 절감과 효율 향상에 기여한다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 44 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">44</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">AI와 접근성 기술 · AI and Accessibility</div><div class="card-thinker">Assistive Technology / 보조 기술</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>AI는 장애인과 소외 계층을 위한 접근성 기술을 혁신적으로 발전시키고 있다. 시각 장애인을 위한 AI 앱은 스마트폰 카메라로 주변 환경을 분석하고 음성으로 설명해 준다. 청각 장애인을 위한 AI 자막 생성 기술은 회의나 수업을 실시간으로 텍스트로 변환한다.</p><p>스티브 호킹 박사는 루게릭병으로 거의 모든 근육 기능을 잃었지만, AI가 탑재된 의사소통 기기를 이용해 연구를 계속하고 책을 출판했다. AI는 장애를 가진 사람들의 삶의 질을 높이고 사회 참여 기회를 확대하는 포용적 기술이다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>AI is revolutionizing accessibility technology. AI apps for the visually impaired analyze surroundings and provide audio descriptions via smartphone. AI captioning generates real-time text for the hearing-impaired. Stephen Hawking, who lost nearly all muscle function to ALS, continued research and published books using an AI-powered communication device. AI is an inclusive technology that improves quality of life and expands social participation for people with disabilities.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">접근성 기술</div><div class="vocab-def">장애인이나 소외 계층이 서비스나 정보를 이용할 수 있도록 돕는 기술</div></div>
+      <div class="vocab-item"><div class="vocab-word">시각 장애인</div><div class="vocab-def">시력을 잃거나 현저히 저하된 사람</div></div>
+      <div class="vocab-item"><div class="vocab-word">청각 장애인</div><div class="vocab-def">청력을 잃거나 현저히 저하된 사람</div></div>
+      <div class="vocab-item"><div class="vocab-word">실시간 자막</div><div class="vocab-def">말하는 내용을 즉각적으로 텍스트로 변환하여 표시하는 기술</div></div>
+      <div class="vocab-item"><div class="vocab-word">포용적 기술</div><div class="vocab-def">모든 사람이 사회에 참여할 수 있도록 장벽을 낮추는 기술</div></div>
+      <div class="vocab-item"><div class="vocab-word">루게릭병(ALS)</div><div class="vocab-def">운동 신경 세포가 점진적으로 파괴되는 신경 질환</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI는 장애인과 소외 계층을 위한 접근성 기술을 혁신하여, 더 포용적인 사회 참여를 가능하게 하는 강력한 도구이다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 45 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">45</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">AI와 공급망 혁신 · AI and Supply Chain Innovation</div><div class="card-thinker">Logistics AI / 물류 AI</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>AI는 전 세계 공급망의 효율성을 극적으로 높이고 있다. 2020년 코로나19 팬데믹은 글로벌 공급망의 취약성을 드러냈다. 마스크 부족, 반도체 품귀, 물류 대란이 이어졌다. AI는 수요 예측, 재고 관리, 물류 최적화 등에서 이런 혼란을 줄이는 데 핵심적 역할을 한다.</p><p>아마존의 AI 예측 시스템은 고객이 주문하기 전에 무엇을 살지 예측하여 물건을 미리 배송 센터로 옮겨 놓는다. 이를 "예측 배송(anticipatory shipping)"이라 한다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>The 2020 COVID-19 pandemic exposed global supply chain vulnerabilities. AI plays a key role in demand forecasting, inventory management, and logistics optimization to reduce such disruptions. Amazon's AI prediction system moves products to distribution centers before customers even order — "anticipatory shipping." AI logistics optimization enables trucks to complete more deliveries per day while using less fuel.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">공급망(supply chain)</div><div class="vocab-def">원자재 생산부터 최종 소비자 전달까지의 전체 유통 과정</div></div>
+      <div class="vocab-item"><div class="vocab-word">수요 예측</div><div class="vocab-def">미래의 제품 수요를 AI로 예측하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">재고 관리</div><div class="vocab-def">필요한 물품을 적절한 양으로 보관하고 관리하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">예측 배송</div><div class="vocab-def">AI가 주문 전에 수요를 예측하여 미리 물건을 배치하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">취약성(vulnerability)</div><div class="vocab-def">특정 위협이나 충격에 쉽게 영향을 받는 성질</div></div>
+      <div class="vocab-item"><div class="vocab-word">물류(logistics)</div><div class="vocab-def">물품의 운반, 보관, 배송을 효율적으로 관리하는 활동</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI는 수요 예측과 물류 최적화를 통해 공급망의 효율성을 높이고, 팬데믹과 같은 위기에서의 취약성을 줄이는 데 기여한다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 46 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">46</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">AI와 교육 격차 · AI and the Education Gap</div><div class="card-thinker">Educational Equity / 교육 형평성</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>AI는 교육의 불평등을 줄이는 강력한 도구가 될 수 있다. 저렴하거나 무료인 AI 튜터는 좋은 사립 교육을 받지 못하는 학생들에게 개인화된 학습 지원을 제공한다. 아프리카, 남아시아, 남미의 학생들도 인터넷만 있으면 세계 최고 수준의 AI 교육 도구를 이용할 수 있다.</p><p>그러나 AI 교육 도구를 이용하려면 인터넷, 스마트 기기, 디지털 리터러시가 필요하다. 이 세 가지를 갖추지 못한 학생들은 오히려 더 뒤처질 수 있다. AI가 교육 격차를 해소하려면 디지털 인프라의 보편적 보급이 선행되어야 한다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>AI can be a powerful tool for reducing educational inequality. Affordable or free AI tutors provide personalized support to students without access to quality private education. Students worldwide can access world-class AI tools with just an internet connection. However, using AI tools requires internet, smart devices, and digital literacy — students lacking these may fall further behind. Universal digital infrastructure must come first.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">교육 격차</div><div class="vocab-def">경제적·지역적 차이로 인한 교육 기회와 질의 불평등</div></div>
+      <div class="vocab-item"><div class="vocab-word">교육 형평성</div><div class="vocab-def">모든 학생이 필요에 따라 적절한 교육 기회를 받는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">디지털 인프라</div><div class="vocab-def">인터넷, 기기, 소프트웨어 등 디지털 활동에 필요한 기반 시설</div></div>
+      <div class="vocab-item"><div class="vocab-word">보편적 보급</div><div class="vocab-def">모든 사람이 특정 서비스나 기술에 접근할 수 있도록 하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">뒤처지다</div><div class="vocab-def">다른 사람이나 기준보다 발전이 느리거나 부족한 상태가 되는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">선행(prerequisite)</div><div class="vocab-def">어떤 일이 이루어지기 위해 먼저 갖추어야 하는 조건</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI는 교육 격차 해소의 잠재력을 지니지만, 디지털 인프라의 보편적 보급 없이는 오히려 격차를 심화시킬 수 있다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 47 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">47</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">AI와 노인 돌봄 · AI and Elder Care</div><div class="card-thinker">Care Robots / 돌봄 로봇</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>전 세계 인구의 고령화가 빠르게 진행되고 있다. 일본의 돌봄 로봇 "팔로(PARO)"는 고령자의 정서적 안정을 돕는 로봇 물개 인형이다. 치매 환자에게 위안을 주고 고독감을 줄이는 효과가 연구로 확인되었다. AI 스피커는 독거 노인이 약을 제때 복용하도록 알려주고, 낙상 사고를 감지하며, 응급 상황 시 보호자에게 연락한다.</p><p>그러나 인간 돌봄의 본질적 가치 — 따뜻함, 공감, 유대감 — 를 로봇이 완전히 대체할 수 있는가는 여전히 의문이다. AI는 인간 돌봄을 보조하는 도구여야지, 대체재여서는 안 된다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>Japan's care robot "PARO" helps elderly individuals achieve emotional stability and reduce loneliness, as confirmed by research. AI speakers remind elderly people living alone to take medications, detect falls, and contact caregivers in emergencies. Yet whether robots can fully replace the essential values of human care — warmth, empathy, and bonding — remains in question. AI should supplement, not replace, human care.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">고령화(aging)</div><div class="vocab-def">사회에서 노인 인구의 비율이 증가하는 현상</div></div>
+      <div class="vocab-item"><div class="vocab-word">돌봄 로봇</div><div class="vocab-def">고령자나 환자를 돌보는 역할을 수행하는 로봇</div></div>
+      <div class="vocab-item"><div class="vocab-word">치매(dementia)</div><div class="vocab-def">기억력 등 인지 기능이 저하되는 진행성 뇌 질환</div></div>
+      <div class="vocab-item"><div class="vocab-word">낙상(fall)</div><div class="vocab-def">균형을 잃고 넘어지는 사고, 고령자에게 특히 위험</div></div>
+      <div class="vocab-item"><div class="vocab-word">독거 노인</div><div class="vocab-def">혼자 생활하는 고령자</div></div>
+      <div class="vocab-item"><div class="vocab-word">유대감(bonding)</div><div class="vocab-def">사람들 사이에 형성되는 심리적 연결과 친밀함</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI와 돌봄 로봇은 고령화 위기의 보조 도구로 가능성을 보이지만, 인간 돌봄의 본질적 가치를 대체할 수 없다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 48 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">48</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">AI와 음악 산업 · AI and the Music Industry</div><div class="card-thinker">Generative Music AI / 음악 생성 AI</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>2023년, AI로 만든 유명 아티스트의 가짜 듀엣 곡이 소셜 미디어에서 폭발적으로 퍼지며 수백만 스트리밍을 기록했다. Suno, Udio 같은 AI 음악 생성 서비스는 텍스트 설명만으로 완성된 노래를 만들어 낸다. 소니, 유니버설 뮤직 등 메이저 음반사들은 AI 음악 서비스를 저작권 침해로 고소했다.</p><p>AI 음악은 배경 음악, 게임 사운드트랙, 광고 등에서 이미 활용되고 있다. 그러나 대중의 감동을 이끄는 음악이 인간의 삶과 경험에서 나온다는 사실은 AI가 쉽게 대체하기 어렵다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>In 2023, an AI-generated fake duet went viral with millions of streams before being removed for copyright infringement. AI services like Suno and Udio create complete songs from text descriptions alone. Major labels sued AI music services for copyright infringement. AI music is already used in backgrounds, game soundtracks, and ads. Yet genuinely moving music that comes from human life and experience remains something AI cannot easily replicate.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">저작권 침해</div><div class="vocab-def">허락 없이 저작권자의 작품을 사용하는 불법 행위</div></div>
+      <div class="vocab-item"><div class="vocab-word">스트리밍</div><div class="vocab-def">인터넷을 통해 음악이나 영상을 실시간으로 재생하는 서비스</div></div>
+      <div class="vocab-item"><div class="vocab-word">음악 생성 AI</div><div class="vocab-def">텍스트나 조건을 입력하면 자동으로 음악을 만드는 AI</div></div>
+      <div class="vocab-item"><div class="vocab-word">사운드트랙</div><div class="vocab-def">영화나 게임 등에서 사용되는 배경 음악</div></div>
+      <div class="vocab-item"><div class="vocab-word">메이저 음반사</div><div class="vocab-def">전 세계적으로 큰 영향력을 가진 대형 음반 회사</div></div>
+      <div class="vocab-item"><div class="vocab-word">감동(moving)</div><div class="vocab-def">깊은 감정적 반응을 불러일으키는 것</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI 음악은 제작 비용을 낮추고 새로운 가능성을 열지만, 저작권 침해와 음악가의 창의성 위협이라는 심각한 과제를 낳고 있다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 49 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">49</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">AI와 메타버스 · AI and the Metaverse</div><div class="card-thinker">Extended Reality / 확장 현실</div></div></div>
+  <div class="card-body">
+    <div class="ko-text"><p>메타버스(metaverse)는 가상현실(VR), 증강현실(AR), 인터넷이 결합된 디지털 세계이다. AI는 메타버스의 핵심 구성 요소이다. AI는 방대한 가상 세계를 실시간으로 렌더링하고, 수백만 명의 사용자와 동시에 상호작용하는 가상 NPC를 구현한다.</p><p>메타(구 페이스북)는 메타버스를 미래의 인터넷으로 선언하며 수십조 원을 투자했다. 그러나 현재의 메타버스 기술은 초기 단계이며, 아직 대중적 수용을 얻지 못했다. 메타버스가 가져올 새로운 중독성, 정체성 문제, 가상과 현실의 경계 혼돈 등의 사회적 문제도 주목받고 있다.</p></div>
+    <div class="en-text"><div class="en-label">English</div><p>The metaverse combines virtual reality (VR), augmented reality (AR), and the internet. AI renders vast virtual worlds in real time and powers NPCs interacting with millions of users simultaneously. Meta declared the metaverse the future of the internet and invested trillions. However, current technology is early-stage and has not achieved mass adoption. Social concerns about new addictions, identity issues, and blurring of virtual and real boundaries are drawing attention.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">메타버스(metaverse)</div><div class="vocab-def">VR·AR·인터넷이 결합된 몰입형 가상 디지털 세계</div></div>
+      <div class="vocab-item"><div class="vocab-word">가상현실(VR)</div><div class="vocab-def">컴퓨터로 만들어진 완전한 디지털 환경에 몰입하는 기술</div></div>
+      <div class="vocab-item"><div class="vocab-word">증강현실(AR)</div><div class="vocab-def">현실 세계에 디지털 정보를 겹쳐 보이게 하는 기술</div></div>
+      <div class="vocab-item"><div class="vocab-word">렌더링</div><div class="vocab-def">3D 가상 공간의 이미지를 실시간으로 생성하는 것</div></div>
+      <div class="vocab-item"><div class="vocab-word">NPC</div><div class="vocab-def">게임이나 가상 세계에서 AI가 제어하는 캐릭터</div></div>
+      <div class="vocab-item"><div class="vocab-word">대중적 수용</div><div class="vocab-def">새로운 기술이 일반 대중에게 널리 받아들여지는 것</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI는 메타버스의 핵심 기술이지만, 중독성·정체성 혼란·가상과 현실의 경계 붕괴 등 새로운 사회적 문제에 대한 논의가 필요하다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+<!-- 50 -->
+<div class="passage-card">
+  <div class="card-header"><div class="card-num">50</div><div class="card-title-block"><div class="card-label">Passage</div><div class="card-theme">AI와 인간의 미래 · AI and the Human Future</div><div class="card-thinker">Future of Humanity / 인류의 미래</div></div></div>
+  <div class="card-body">
+    <div class="ko-text">
+      <p>AI는 인류 역사에서 가장 변혁적인 기술 중 하나가 되고 있다. 불, 인쇄술, 산업 혁명, 인터넷에 이은 다음 문명적 전환점이 AI라는 것은 분명해 보인다. AI는 의료, 교육, 환경, 경제, 안보 모든 분야에서 동시에 혁명을 일으키고 있다.</p>
+      <p>그러나 기술 자체는 선도 악도 아니다. AI가 인류에게 좋은 것이 될지, 나쁜 것이 될지는 우리가 어떻게 개발하고, 사용하고, 규제하는지에 달려 있다. AI의 미래는 기술의 문제가 아니라 인간의 선택과 가치관의 문제이다.</p>
+      <p>"AI를 두려워하지 말고, AI가 두려워할 인간이 되어라." 비판적 사고, 윤리적 판단, 창의성, 공감 능력 — 이것이 AI 시대 인간의 핵심 역량이다.</p>
+    </div>
+    <div class="en-text"><div class="en-label">English</div><p>AI is becoming one of the most transformative technologies in human history — the next civilizational turning point after fire, printing, the Industrial Revolution, and the internet. AI is simultaneously revolutionizing medicine, education, the environment, the economy, and security. Yet technology itself is neither good nor evil: whether AI becomes good or bad for humanity depends on how we develop, use, and regulate it. The future of AI is not a technological question but one of human choice and values. "Don't fear AI — become the kind of human AI should fear." Critical thinking, ethical judgment, creativity, and empathy are humanity's core competencies in the AI age.</p></div>
+    <div class="vocab-section"><div class="vocab-label">핵심 어휘 · Key Vocabulary</div><div class="vocab-grid">
+      <div class="vocab-item"><div class="vocab-word">변혁적(transformative)</div><div class="vocab-def">사회나 문명을 근본적으로 변화시키는 성질</div></div>
+      <div class="vocab-item"><div class="vocab-word">문명적 전환점</div><div class="vocab-def">인류 문명의 방향을 근본적으로 바꾸는 역사적 순간</div></div>
+      <div class="vocab-item"><div class="vocab-word">비판적 사고</div><div class="vocab-def">정보를 분석하고 독립적으로 판단하는 능력</div></div>
+      <div class="vocab-item"><div class="vocab-word">윤리적 판단</div><div class="vocab-def">옳고 그름을 도덕적으로 평가하는 능력</div></div>
+      <div class="vocab-item"><div class="vocab-word">핵심 역량</div><div class="vocab-def">특정 시대나 분야에서 필수적으로 필요한 능력</div></div>
+      <div class="vocab-item"><div class="vocab-word">가치관(values)</div><div class="vocab-def">무엇이 중요하고 옳은지에 대한 개인이나 사회의 믿음 체계</div></div>
+    </div></div>
+    <div class="main-idea"><div class="main-idea-icon">💡</div><div><div class="main-idea-label">Main Idea · 주제</div><div class="main-idea-text">AI의 미래는 기술의 문제가 아닌 인간의 선택과 가치관의 문제이며, AI 시대의 핵심 역량은 비판적 사고·윤리·창의성·공감 능력이다.</div></div></div>
+    <div class="reading-log"><div class="log-box">1회독 <span>___월 ___일</span></div><div class="log-box">2회독 <span>___월 ___일</span></div></div>
+  </div>
+</div>
+
+</div><!-- /container -->
+
+<div class="back-cover">
+  <div class="logo">PLA</div>
+  <p>Phillips Leaders Academy<br>285 Gosanhu-ro, Seo-gu, Incheon<br>서부 제2711호 · Vol. 5 AI &amp; Technology</p>
+  <p style="margin-top:20px;font-size:10px;">All rights reserved. No part of this publication may be reproduced without prior written permission.</p>
+</div>
+
+</body>
+</html>
